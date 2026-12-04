@@ -1,0 +1,90 @@
+/* Camada institucional Cara Core Informatica — vitrine Circuito Ferradura.
+   Reaponta os tokens cc-i-* de caracore-institutional-components.css para a
+   paleta escura desta loja e concentra o layout da barra e do rodape.
+   Nao altera links de download, versoes, tamanhos, hashes nem metadados SEO.
+   Carregar depois de caracore-institutional-components.css. */
+
+/* Variante escura: aplicada na propria barra e no proprio rodape (class no
+   elemento), e nunca no <body>, para nao herdar cor de texto nas paginas
+   claras do curso (fundo #f8f9fa). */
+.cc-i-topbar--dark,
+.cc-i-foot--dark {
+  --cc-i-surface: var(--bg-card, #252a30);
+  --cc-i-border: var(--border, #373e47);
+  --cc-i-text: var(--text-primary, #e6edf3);
+  --cc-i-muted: var(--text-secondary, #d0d7de);
+  --cc-i-link: var(--accent-blue, #58a6ff);
+  --cc-i-accent: var(--accent-cyan, #06b6d4);
+}
+
+/* index.html ja declara cc-i-page no <body>. Sem esta linha o texto herdaria
+   o token claro da camada compartilhada sobre fundo escuro. */
+body.cc-i-page {
+  --cc-i-text: var(--text-primary, #e6edf3);
+  --cc-i-muted: var(--text-secondary, #d0d7de);
+}
+
+.cc-i-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 8px;
+  width: min(900px, calc(100% - 32px));
+  margin: 14px auto 0;
+  padding: 8px 14px;
+  border: 1px solid var(--cc-i-border);
+  border-left: 3px solid var(--cc-i-accent);
+  border-radius: 10px;
+  background: var(--cc-i-surface);
+  color: var(--cc-i-text);
+  font-size: 0.86rem;
+  line-height: 1.7;
+}
+
+.cc-i-topbar-sep {
+  color: var(--cc-i-muted);
+  user-select: none;
+}
+
+.cc-i-backlink {
+  color: var(--cc-i-link);
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 4px;
+}
+
+.cc-i-backlink:hover,
+.cc-i-backlink:focus-visible {
+  text-decoration: underline;
+}
+
+.cc-i-backlink:focus-visible {
+  outline: 2px solid var(--cc-i-link);
+  outline-offset: 2px;
+}
+
+.cc-i-foot {
+  width: min(900px, calc(100% - 32px));
+  margin: 30px auto 8px;
+  padding: 12px 0 0;
+  border-top: 1px solid var(--cc-i-border);
+  color: var(--cc-i-muted);
+  font-size: 0.8rem;
+  line-height: 1.7;
+  text-align: center;
+}
+
+@media (max-width: 639px) {
+  .cc-i-topbar {
+    gap: 1px 6px;
+    margin-top: 10px;
+    padding: 8px 12px;
+    font-size: 0.8rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cc-i-backlink {
+    transition: none;
+  }
+}
