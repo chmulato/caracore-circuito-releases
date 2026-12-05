@@ -1,11 +1,17 @@
 /* Camada institucional Cara Core Informatica — vitrine Circuito Ferradura.
-   Reaponta os tokens cc-i-* de caracore-institutional-components.css para a
-   paleta escura desta loja e concentra o layout da barra e do rodape.
+   Padrao comum de topo e rodape nas tres vitrines educacionais (ETE, Reino
+   OIDC, Circuito Ferradura): geometria identica, cor propria do produto.
+   Os tokens cc-i-* de base vem de caracore-institutional-components.css;
+   este arquivo define a geometria, o acento e a variante escura.
    Nao altera links de download, versoes, tamanhos, hashes nem metadados SEO.
    Carregar depois de caracore-institutional-components.css. */
 
+:root {
+  --cc-i-accent: #15803d;
+}
+
 /* Variante escura: aplicada na propria barra e no proprio rodape (class no
-   elemento), e nunca no <body>, para nao herdar cor de texto nas paginas
+   elemento), e nunca no <body>, para nao herdar cor de texto nas duas paginas
    claras do curso (fundo #f8f9fa). */
 .cc-i-topbar--dark,
 .cc-i-foot--dark {
@@ -14,7 +20,7 @@
   --cc-i-text: var(--text-primary, #e6edf3);
   --cc-i-muted: var(--text-secondary, #d0d7de);
   --cc-i-link: var(--accent-blue, #58a6ff);
-  --cc-i-accent: var(--accent-cyan, #06b6d4);
+  --cc-i-accent: #22c55e;
 }
 
 /* index.html ja declara cc-i-page no <body>. Sem esta linha o texto herdaria
@@ -22,14 +28,24 @@
 body.cc-i-page {
   --cc-i-text: var(--text-primary, #e6edf3);
   --cc-i-muted: var(--text-secondary, #d0d7de);
+  --cc-i-accent: #22c55e;
 }
 
-.cc-i-topbar {
+/* Geometria canonica: 900 px contidos, uma linha no desktop, duas no mobile.
+   O par body.cc-i-page neutraliza o bloco de 980 px da folha de componentes
+   (mesma especificidade, cascade posterior) para que as tres vitrines fechem
+   na mesma largura e na mesma altura. O par `width` + `max-width` encosta a
+   faixa na coluna da propria pagina: o reentrance de 32 px so vale quando o
+   corpo ja nao tem padding; somando ao do produto a faixa ficava 32 px mais
+   estreita que o conteudo, medido em 24 paginas @390. */
+.cc-i-topbar,
+body.cc-i-page .cc-i-topbar {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 2px 8px;
-  width: min(900px, calc(100% - 32px));
+  width: min(900px, 100%);
+  max-width: calc(100vw - 32px);
   box-sizing: border-box;
   margin: 14px auto 0;
   padding: 8px 14px;
@@ -64,24 +80,65 @@ body.cc-i-page {
   outline-offset: 2px;
 }
 
-.cc-i-foot {
-  width: min(900px, calc(100% - 32px));
+/* Banda do rodape: autopintada com os mesmos tokens do chip do topo, porque o
+   fundo hospedeiro muda de pagina para pagina e um texto secundario sobre o
+   verde da loja daria 1,27:1. Assim a faixa e legivel em qualquer corpo. */
+.cc-i-foot,
+body.cc-i-page .cc-i-foot {
+  display: block;
+  width: min(900px, 100%);
+  max-width: calc(100vw - 32px);
   box-sizing: border-box;
   margin: 30px auto 8px;
-  padding: 12px 0 0;
-  border-top: 1px solid var(--cc-i-border);
+  padding: 12px 14px;
+  border: 1px solid var(--cc-i-border);
+  border-left: 3px solid var(--cc-i-accent);
+  border-radius: 10px;
+  background: var(--cc-i-surface);
   color: var(--cc-i-muted);
   font-size: 0.8rem;
   line-height: 1.7;
   text-align: center;
 }
 
+/* Duas linhas no rodape: assinatura com CNPJ e links canonicos. O reset
+   evita que a margem padrao do <p> estique a faixa institucional. */
+.cc-i-foot p {
+  margin: 0;
+}
+
+.cc-i-foot p + p {
+  margin-top: 6px;
+}
+
+/* Rodape em pagina clara: o secundario da camada compartilhada (#5d6f82) fica
+   em 4,35:1 sobre o corpo claro do curso, abaixo do piso AA de 4,5:1. O tom
+   abaixo mantem a familia do cinza-azul e passa nas claridades medidos.
+   So o rodape claro: a variante --dark e a barra superior nao se mexem. */
+.cc-i-foot:not(.cc-i-foot--dark) {
+  --cc-i-muted: #526475;
+}
+
 @media (max-width: 639px) {
-  .cc-i-topbar {
+  .cc-i-topbar,
+  body.cc-i-page .cc-i-topbar {
     gap: 1px 6px;
     margin-top: 10px;
     padding: 8px 12px;
     font-size: 0.8rem;
+  }
+
+  .cc-i-foot,
+  body.cc-i-page .cc-i-foot {
+    margin-top: 24px;
+    padding: 10px 12px;
+  }
+}
+
+@media print {
+  .cc-i-topbar,
+  .cc-i-foot {
+    display: none;
   }
 }
 
