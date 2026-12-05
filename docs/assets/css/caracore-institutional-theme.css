@@ -147,3 +147,119 @@ body.cc-i-page .cc-i-foot {
     transition: none;
   }
 }
+
+
+/* ---------------------------------------------------------------------
+   Barra de navegacao do produto (Circuito Ferradura) no mesmo ritmo da faixa
+   institucional: a mesma coluna contida, a mesma caixa, a marca a esquerda.
+   Em desktop, uma linha so; abaixo de 992 px cada vitrine usa o proprio menu
+   retratil, e onde nao ha botao os links enrolam dentro da mesma caixa.
+   Nenhum link, versao, hash, tamanho ou preco e tocado por este bloco.
+   Marcador: cc-i-product-nav
+   --------------------------------------------------------------------- */
+nav.navbar.navbar-dark {
+  width: min(900px, 100%);
+  max-width: calc(100vw - 32px);
+  box-sizing: border-box;
+  margin: 8px auto 0;
+  padding: 8px 14px;
+  border: 1px solid var(--cc-i-border);
+  border-left: 3px solid var(--cc-i-accent);
+  border-radius: 10px;
+  font-size: 0.86rem;
+  line-height: 1.7;
+  position: static;
+  z-index: auto;
+}
+
+/* O container proprio da barra perde a largura herdada e preenche a caixa. */
+nav.navbar.navbar-dark > .container,
+nav.navbar.navbar-dark > .container-fluid {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 14px;
+}
+
+/* A marca abre a linha e empurra os links; o tamanho casa com a faixa de cima. */
+nav.navbar.navbar-dark .navbar-brand {
+  margin-right: auto;
+  white-space: nowrap;
+  font-size: 0.86rem;
+  line-height: 1.7;
+}
+
+nav.navbar.navbar-dark .nav-link {
+  padding: 2px 8px;
+  white-space: nowrap;
+}
+
+@media (min-width: 992px) {
+  /* Painel aberto e hamburguer fora de circulacao: os links existem sem JavaScript. */
+  nav.navbar.navbar-dark .navbar-collapse.collapse {
+    display: flex;
+    flex-wrap: wrap;
+    flex-grow: 0;
+    flex-basis: auto;
+    width: auto;
+  }
+
+  nav.navbar.navbar-dark .navbar-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 0;
+    gap: 0 6px;
+  }
+
+  nav.navbar.navbar-dark .nav-item {
+    display: flex;
+    align-items: center;
+  }
+
+  nav.navbar.navbar-dark .navbar-toggler {
+    display: none;
+  }
+}
+
+@media (max-width: 991.98px) {
+  /* O painel aberto vira lista: alvo de toque de 44 px por linha. */
+  nav.navbar.navbar-dark .navbar-collapse.show .navbar-nav .nav-link,
+  nav.navbar.navbar-dark .navbar-collapse.collapsing .navbar-nav .nav-link {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 6px 8px;
+  }
+}
+
+@media (max-width: 639px) {
+  nav.navbar.navbar-dark {
+    margin: 6px auto 0;
+    padding: 8px 12px;
+    font-size: 0.8rem;
+  }
+
+  nav.navbar.navbar-dark .navbar-brand {
+    font-size: 0.8rem;
+  }
+
+  nav.navbar.navbar-dark > .container,
+  nav.navbar.navbar-dark > .container-fluid {
+    gap: 2px 10px;
+  }
+
+  nav.navbar.navbar-dark .nav-link {
+    padding: 3px 7px;
+  }
+}
+
+@media print {
+  nav.navbar.navbar-dark {
+    display: none;
+  }
+}
