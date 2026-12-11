@@ -725,6 +725,71 @@ img { max-width: 100%; height: auto; }
     }
 }
 
+@media (max-width: 768px) {
+    /* Telas estreitas (360-412px): nada forca a pagina a rolar para o lado.
+       O que tem largura propria rola dentro de si (.console-block). */
+    html,
+    body {
+        max-width: 100%;
+    }
+
+    .container,
+    .container-fluid,
+    .content-section,
+    .card,
+    .alert-palotina,
+    .alert-terra,
+    .alert-ferradura,
+    .checklist-item,
+    .flashcard {
+        max-width: 100%;
+    }
+
+    /* Grades e colunas empilham; o offset do Bootstrap viraria largura a mais
+       e cortaria a caixa */
+    .row > [class*="col-"] {
+        flex: 0 0 100%;
+        max-width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    /* Palavra longa quebra em vez de esticar a caixa */
+    p,
+    li,
+    small,
+    .lead,
+    .text-muted,
+    .node-description,
+    .hero-subtitle {
+        overflow-wrap: anywhere;
+    }
+
+    /* Alvos de toque de 44px a 48px por largura, e nao so por pointer:coarse */
+    .btn,
+    .nav-link,
+    .dropdown-item,
+    .form-control,
+    .navbar-toggler {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+    }
+
+    .btn-lg {
+        min-height: 48px;
+    }
+
+    .navbar-toggler {
+        min-width: 44px;
+    }
+
+    .form-check-input {
+        width: 1.35em;
+        height: 1.35em;
+    }
+}
+
 @media (max-width: 575.98px) {
     .hero-image { height: 300px; }
     h1.hero-title { font-size: 1.6rem; }
@@ -978,6 +1043,47 @@ body:has(#lgpd-banner:not(.d-none)) .pwa-aviso {
     background: transparent;
     color: #666;
     padding: .2rem .45rem;
+}
+
+@media (max-width: 768px) {
+    /* Alvos de toque de 44px: os dois botoes do cartao de instalacao eram
+       menores que o minimo tocavel no celular */
+    .pwa-botao,
+    .pwa-fechar {
+        min-width: 44px;
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .pwa-botao {
+        padding: .55rem .9rem;
+        font-size: .875rem;
+    }
+
+    .pwa-fechar {
+        padding: .55rem .7rem;
+        border: 1px solid rgba(0, 0, 0, .15);
+    }
+
+    /* Cartao usa a largura do celular sem passar de 20rem */
+    .pwa-instalar {
+        max-width: min(20rem, calc(100vw - 1.5rem));
+        padding: .8rem .85rem;
+    }
+
+    .pwa-instalar-titulo {
+        font-size: .95rem;
+    }
+
+    .pwa-instalar-texto {
+        font-size: .875rem;
+    }
+
+    .pwa-acoes {
+        gap: .5rem;
+    }
 }
 
 @media print {
