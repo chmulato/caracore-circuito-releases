@@ -2,10 +2,10 @@
  * Circuito Ferradura — camada PWA do curso: registro do service worker,
  * cartao de instalacao e indicador de rede. Tudo local, sem CDN.
  *
- * O service worker so existe em origem segura; em file:// (caso do .exe, que
- * abre o curso do disco) ele nao registra e o script falha silencioso, sem
- * erro de console e sem mudar a pagina. O aviso de rede e o cartao de
- * instalacao aparecem em qualquer origem porque nao dependem do worker.
+ * O service worker so existe em origem segura; aberto direto do disco
+ * (file://) ele nao registra e o script falha silencioso, sem erro de
+ * console e sem mudar a pagina. O aviso de rede e o cartao de instalacao
+ * aparecem em qualquer origem porque nao dependem do worker.
  */
 
 (function () {
