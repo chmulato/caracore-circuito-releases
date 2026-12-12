@@ -147,7 +147,9 @@ CLASSES = ["BURACO", "QUASE", "VOOU", "LENDÁRIO"]</code></pre>
 X_treino, X_teste, y_treino, y_teste = train_test_split(
     X, y, test_size=0.25, random_state=42
 )
-modelo = DecisionTreeClassifier(max_depth=4, random_state=42)
+modelo = DecisionTreeClassifier(
+    max_depth=4, random_state=42
+)
 modelo.fit(X_treino, y_treino)
 
 novo_piloto = [[8.0, 67, 21]]
@@ -169,7 +171,12 @@ precisao = accuracy_score(y_teste, modelo.predict(X_teste))
         self.modelo = modelo
         self.classes = classes
 
-    <span class="prompt">def</span> analisar(self, velocidade: float, peso: float, inclinacao: float) -&gt; str:
+    <span class="prompt">def</span> analisar(
+        self,
+        velocidade: float,
+        peso: float,
+        inclinacao: float,
+    ) -&gt; str:
         entrada = [[velocidade, peso, inclinacao]]
         codigo = self.modelo.predict(entrada)[0]
         resultado = self.classes[codigo]

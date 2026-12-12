@@ -257,14 +257,23 @@ id_token_payload = {
     "email": "ciclano@ferradura.dev",
 }
 
-<span class="prompt">def</span> piloto_autenticado(claims: dict, assinatura_valida: bool) -&gt; bool:
+<span class="prompt">def</span> piloto_autenticado(
+    claims: dict,
+    assinatura_valida: bool,
+) -&gt; bool:
     <span class="comment"># assinatura conferida com a chave publicada em jwks_uri</span>
     <span class="prompt">if not</span> assinatura_valida:
-        <span class="prompt">raise</span> ValueError("assinatura inválida: token recusado")
+        <span class="prompt">raise</span> ValueError(
+            "assinatura inválida: token recusado"
+        )
     <span class="prompt">if</span> claims.get("iss") != ISS_ESPERADO:
-        <span class="prompt">raise</span> ValueError("iss errado: token de outro sistema, recusado")
+        <span class="prompt">raise</span> ValueError(
+            "iss errado: token de outro sistema, recusado"
+        )
     <span class="prompt">if</span> claims.get("aud") != CLIENT_ID:
-        <span class="prompt">raise</span> ValueError("aud errado: token emitido para outra aplicação, recusado")
+        <span class="prompt">raise</span> ValueError(
+            "aud errado: token emitido para outra aplicação, recusado"
+        )
     <span class="prompt">if</span> claims.get("exp", 0) &lt;= time.time():
         <span class="prompt">raise</span> ValueError("token expirado, recusado")
     <span class="prompt">if</span> claims.get("nonce") != nonce_enviado:
@@ -275,9 +284,15 @@ id_token_payload = {
 piloto_autenticado(id_token_payload, assinatura_valida=True)
 
 <span class="comment"># Exemplo de token recusado: iss de outro sistema</span>
-token_recusado = dict(id_token_payload, iss="https://outro.example")
+token_recusado = dict(
+    id_token_payload,
+    iss="https://outro.example",
+)
 <span class="prompt">try</span>:
-    piloto_autenticado(token_recusado, assinatura_valida=True)
+    piloto_autenticado(
+        token_recusado,
+        assinatura_valida=True,
+    )
 <span class="prompt">except</span> ValueError <span class="prompt">as</span> erro:
     <span class="prompt">print</span>(erro)</code></pre>
             </div>

@@ -304,6 +304,7 @@ code {
     padding: 3.25rem 1.5rem 1.5rem;
     box-shadow: 0 14px 34px rgba(17,24,39,.28);
     overflow-x: auto;
+    overscroll-behavior-x: contain;
     margin: 1.75rem 0;
 }
 .console-block::before {
@@ -787,6 +788,23 @@ img { max-width: 100%; height: auto; }
     .form-check-input {
         width: 1.35em;
         height: 1.35em;
+    }
+
+    /* Dica discreta de rolagem horizontal no celular: o escurecimento da
+       borda direita fica preso a ela (attachment scroll) enquanto o codigo
+       rola por dentro do bloco. Fundo nao ocupa largura nem mexe no padding,
+       entao a pagina continua sem rolagem horizontal. Os 19 blocos de codigo
+       do curso tem ao menos uma linha acima do que cabe em 360px, logo a
+       dica nunca mente. Acima de 768px a regra nao existe e o desktop segue
+       igual. */
+    .console-block {
+        background-image:
+            linear-gradient(to left, rgba(2, 6, 23, .78), rgba(2, 6, 23, 0)),
+            linear-gradient(180deg, rgba(255, 255, 255, .035), rgba(255, 255, 255, 0) 3rem);
+        background-position: right top, left top;
+        background-size: 1.5rem 100%, 100% 100%;
+        background-repeat: no-repeat, no-repeat;
+        background-color: #111827;
     }
 }
 

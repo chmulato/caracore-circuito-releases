@@ -138,7 +138,9 @@
         ]
 
     centavos = int(round(total * 100))
-    base, resto = divmod(centavos, len(participantes))
+    base, resto = divmod(
+        centavos, len(participantes)
+    )
     <span class="prompt">return</span> {
         nome: (base + (1 <span class="prompt">if</span> i &lt; resto <span class="prompt">else</span> 0)) / 100
         <span class="prompt">for</span> i, nome <span class="prompt">in</span> enumerate(participantes)
