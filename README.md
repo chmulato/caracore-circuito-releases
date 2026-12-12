@@ -59,5 +59,5 @@ Cara Core Informatica
 
 CNPJ: 23.969.028/0001-37
 
-Site institucional: https://www.caracore.com.br
+Site institucional: https://caracore.com.br
 
