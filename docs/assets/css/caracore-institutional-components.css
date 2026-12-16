@@ -38,3 +38,11 @@ body.cc-i-page .cc-i-muted {
 body.cc-i-page .cc-i-card {
   border-radius: 12px;
 }
+
+/* Caracol Lab: marca de contorno na topbar institucional */
+.cc-i-caracol {
+  width: 1.05rem;
+  height: 1.05rem;
+  vertical-align: -0.18rem;
+  margin-right: 0.4rem;
+}

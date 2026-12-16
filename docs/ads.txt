@@ -1,0 +1,7 @@
+# ads.txt — Cara Core Informática · Caracol Lab Escola e Aprendizado
+# Formato da linha diretiva: identificador-do-editor, dominios, relacao, cert-id
+# Nenhuma linha diretiva nesta copia: o identificador do editor do Google AdSense
+# nao existe em nenhuma das duas arvores nem nos hosts ao vivo (ads.txt devolve
+# 404 em caracore.com.br, circuito.caracore.com.br e download.caracore.com.br,
+# medido em 2026-12-16). Preencher com o ca-pub real antes de publicar; sem ele o
+# AdSense trata este arquivo como vazio e o cartao estatico do rodape segue valendo.
