@@ -2,15 +2,25 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <link rel="icon" href="../assets/images/favicon.ico" type="image/x-icon">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Apresentação do curso — Circuito Ferradura</title>
-    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/style.css">
+    <meta name="theme-color" content="#1a7a3c">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Ferradura">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" type="image/png" sizes="192x192" href="../assets/icons/icon-192.png">
+    <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+    <title>Circuito Ferradura — Demo Interativo Console</title>
+    <link href="../assets/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="icon" href="../assets/images/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="../assets/css/caracore-institutional-theme.css">
+  <link rel="stylesheet" href="../assets/css/natal-2026.css">
     <style>
         :root {
-            --verde-pista: #0e5a28;
-            --verde-claro: #146b32;
+            --verde-pista: #1a7a3c;
+            --verde-claro: #2da858;
             --terra-vermelha: #b03a2e;
             --amarelo-palotina: #f4c430;
             --cinza-console: #1e1e1e;
@@ -21,8 +31,12 @@
             font-family: 'Segoe UI', system-ui, sans-serif;
         }
 
+        .navbar-ferradura {
+            background-color: var(--verde-pista);
+        }
+
         .hero {
-            background: linear-gradient(135deg, #0c3d1e 0%, #146b32 100%);
+            background: linear-gradient(135deg, var(--verde-pista) 0%, var(--verde-claro) 60%, var(--amarelo-palotina) 100%);
             color: white;
             padding: 5rem 0 4rem;
         }
@@ -37,7 +51,7 @@
         }
 
         .hero h1 { font-size: 3.2rem; font-weight: 800; }
-        .hero .subtitulo { font-size: 1.25rem; color: #ffffff; }
+        .hero .subtitulo { font-size: 1.25rem; opacity: .9; }
 
         .console-block {
             background:
@@ -79,20 +93,20 @@
         }
         .card-fase:hover { transform: translateY(-4px); }
         .card-fase .card-header {
-            background-color: #0e5a28;
+            background-color: var(--verde-pista);
             color: white;
             border-radius: 1rem 1rem 0 0 !important;
             font-weight: 700;
         }
 
         .badge-fase {
-            background-color: #0e5a28;
-            color: #ffffff;
+            background-color: var(--verde-claro);
+            color: white;
         }
 
         .btn-download {
-            background-color: #0e5a28;
-            border-color: #0e5a28;
+            background-color: var(--verde-pista);
+            border-color: var(--verde-pista);
             color: white;
             font-size: 1.15rem;
             font-weight: 700;
@@ -100,13 +114,13 @@
             padding: .75rem 2rem;
         }
         .btn-download:hover {
-            background-color: #0c3d1e;
-            border-color: #0c3d1e;
-            color: #ffffff;
+            background-color: var(--verde-claro);
+            border-color: var(--verde-claro);
+            color: white;
         }
 
         .secao-titulo {
-            color: #0e5a28;
+            color: var(--verde-pista);
             font-weight: 800;
             position: relative;
             padding-bottom: .5rem;
@@ -141,7 +155,7 @@
 
         .tag-versao {
             background: #e8f5e9;
-            color: #0e5a28;
+            color: var(--verde-pista);
             border: 1px solid var(--verde-claro);
             border-radius: .4rem;
             padding: .15rem .6rem;
@@ -204,100 +218,96 @@
             }
         }
     </style>
-  <link rel="stylesheet" href="../assets/css/caracore-core-typography.css">
-  <link rel="stylesheet" href="../assets/css/caracore-institutional-components.css">
-  <link rel="stylesheet" href="../assets/css/caracore-institutional-theme.css">
-  <link rel="stylesheet" href="../assets/css/natal-2026.css">
+  <link rel="stylesheet" href="/assets/css/caracore-core-typography.css">
+  <link rel="stylesheet" href="/assets/css/caracore-institutional-components.css">
+    <link rel="canonical" href="https://circuito.caracore.com.br/curso/apresentacao_circuito_ferradura.html">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'">
     <meta name="description" content="Apresentação do curso Circuito Ferradura: as seis fases, a instalação como aplicativo no celular e no computador e o estudo offline.">
-    <link rel="canonical" href="https://circuito.caracore.com.br/curso/apresentacao_circuito_ferradura.html">
-        <meta property="og:site_name" content="Circuito Ferradura — Caracol Lab Escola e Aprendizado">
+    <meta property="og:site_name" content="Circuito Ferradura — Caracol Lab Escola e Aprendizado">
     <meta property="og:locale" content="pt_BR">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Circuito Ferradura — Demo Interativo Console">
+    <meta property="og:description" content="Apresentação do curso Circuito Ferradura: as seis fases, a instalação como aplicativo no celular e no computador e o estudo offline.">
+    <meta property="og:url" content="https://circuito.caracore.com.br/curso/apresentacao_circuito_ferradura.html">
+    <meta property="og:image" content="https://circuito.caracore.com.br/curso/assets/img/imagem_inicial.webp">
     <meta property="og:image:alt" content="Caracol Lab Escola e Aprendizado — Circuito Ferradura">
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-    "@context": "https://schema.org",
-    "@graph": [
-    {
-    "@type": "Course",
-    "name": "Apresentação do curso — Circuito Ferradura",
-    "description": "Apresentação do curso Circuito Ferradura: as seis fases, a instalação como aplicativo no celular e no computador e o estudo offline.",
-    "url": "https://circuito.caracore.com.br/curso/apresentacao_circuito_ferradura.html",
-    "inLanguage": "pt-BR",
-    "isAccessibleForFree": true,
-    "teaches": [
-    "Ábaco romano",
-    "Lógica",
-    "Python"
-    ],
-    "provider": {
-    "@id": "https://caracore.com.br/#organizacao"
-    }
+      "@type": "Course",
+      "name": "Circuito Ferradura — Demo Interativo Console",
+      "description": "Apresentação do curso Circuito Ferradura: as seis fases, a instalação como aplicativo no celular e no computador e o estudo offline.",
+      "url": "https://circuito.caracore.com.br/curso/apresentacao_circuito_ferradura.html",
+      "inLanguage": "pt-BR",
+      "isAccessibleForFree": true,
+      "teaches": [
+        "Ábaco romano",
+        "Lógica",
+        "Python"
+      ],
+      "provider": {
+        "@id": "https://caracol.caracore.com.br/#organizacao"
+      }
     },
     {
-    "@type": "Organization",
-    "@id": "https://caracore.com.br/#organizacao",
-    "name": "Cara Core Informática",
-    "alternateName": "Caracol Lab Escola e Aprendizado",
-    "url": "https://caracore.com.br/",
-    "logo": "https://circuito.caracore.com.br/assets/img/caracol.svg",
-    "email": "suporte@caracore.com.br",
-    "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Campo Largo",
-    "addressRegion": "PR",
-    "addressCountry": "BR"
+      "@type": "Organization",
+      "@id": "https://caracol.caracore.com.br/#organizacao",
+      "name": "Caracol Lab Escola e Aprendizado",
+      "url": "https://caracol.caracore.com.br/",
+      "logo": "https://circuito.caracore.com.br/assets/img/caracol.svg",
+      "parentOrganization": {
+        "@id": "https://caracore.com.br/#organizacao"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://caracore.com.br/#organizacao",
+      "name": "Cara Core Informática",
+      "url": "https://caracore.com.br/",
+      "logo": "https://circuito.caracore.com.br/assets/img/caracol.svg",
+      "description": "Empresa de suporte do produto: canal por WhatsApp, Telegram e e-mail. O produto pertence ao Caracol Lab Escola e Aprendizado.",
+      "email": "suporte@caracore.com.br",
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "telephone": "+5541999097797",
+          "availableLanguage": [
+            "pt-BR"
+          ]
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "suporte@caracore.com.br",
+          "availableLanguage": [
+            "pt-BR"
+          ]
+        }
+      ],
+      "sameAs": [
+        "https://t.me/chmulato"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Campo Largo",
+        "addressRegion": "PR",
+        "addressCountry": "BR"
+      }
     }
-    }
-    ]
-    }
-    </script>
-        <meta property="og:title" content="Apresentação do curso — Circuito Ferradura">
-    <meta property="og:description" content="Apresentação do curso Circuito Ferradura: as seis fases, a instalação como aplicativo no celular e no computador e o estudo offline.">
-    <meta property="og:image" content="https://circuito.caracore.com.br/curso/assets/img/imagem_inicial.webp">
-    <meta property="og:url" content="https://circuito.caracore.com.br/curso/apresentacao_circuito_ferradura.html">
-    <meta property="og:type" content="website">
-    <link rel="manifest" href="manifest.webmanifest">
-    <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"Organization","name":"Caracol Lab Escola e Aprendizado","alternateName":"Caracol Lab","url":"https://circuito.caracore.com.br/","logo":"https://circuito.caracore.com.br/assets/img/caracol.svg","brand":{"@type":"Brand","name":"Caracol Lab Escola e Aprendizado"},"parentOrganization":{"@type":"Organization","name":"Cara Core Informática","identifier":"CNPJ 23.969.028/0001-37","address":{"@type":"PostalAddress","addressLocality":"Campo Largo","addressRegion":"PR","addressCountry":"BR"}},"publisher":{"@type":"Organization","name":"Cara Core Informática"}}
+  ]
+}
     </script>
 </head>
 <body>
-<nav class="cc-i-topbar" aria-label="Navegação institucional">
-<a class="cc-i-backlink cc-i-brand" href="https://caracol.caracore.com.br/"><img class="cc-i-brand-logo" src="../assets/img/caracol.svg" alt="" aria-hidden="true" width="28" height="19">Caracol Lab Escola e Aprendizado</a>
-<span class="cc-i-topbar-sep" aria-hidden="true">·</span>
-<a class="cc-i-backlink" href="https://caracore.com.br/">Cara Core Informática</a>
-<span class="cc-i-topbar-sep" aria-hidden="true">·</span>
-<a class="cc-i-backlink" href="https://caracore.com.br/portfolio.html" rel="noopener">Portfólio</a>
-<span class="cc-i-topbar-sep" aria-hidden="true">·</span>
-<a class="cc-i-backlink" href="https://download.caracore.com.br/download.html#circuito" rel="noopener">Central de Downloads</a>
-</nav>
 
 <!-- Navbar -->
-<nav class="navbar navbar-expand-lg navbar-dark">
+<nav class="navbar navbar-expand-lg navbar-ferradura navbar-dark">
     <div class="container">
-        <a class="navbar-brand" href="index.html"><img class="cc-caracol-logo" src="assets/img/caracol.svg" alt="" width="26" height="26" aria-hidden="true">🏁 Circuito Ferradura<span class="tag-versao">v2.0.24</span></a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ms-auto">
-                <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
-                <li class="nav-item dropdown">
-                    <button type="button" class="nav-link dropdown-toggle" id="navFases" data-bs-toggle="dropdown">Fases</button>
-                    <ul class="dropdown-menu" aria-labelledby="navFases">
-                        <li><a class="dropdown-item" href="fase_01.html">Fase 1 — O Terreno Vazio</a></li>
-                        <li><a class="dropdown-item" href="fase_02.html">Fase 2 — A Curva da Paineira</a></li>
-                        <li><a class="dropdown-item" href="fase_03.html">Fase 3 — O Salto da Rampa</a></li>
-                        <li><a class="dropdown-item" href="fase_04.html">Fase 4 — A Subida de Recuperação</a></li>
-                        <li><a class="dropdown-item" href="fase_05.html">Fase 5 — A Grande Corrida</a></li>
-                        <li><a class="dropdown-item" href="fase_06.html">Fase 6 — O Lucro na Calçada</a></li>
-                    </ul>
-                </li>
-                <li class="nav-item"><a class="nav-link" href="mundo_do_conhecimento.html">Pista</a></li>
-                <li class="nav-item"><a class="nav-link" href="conclusao.html">Registro de conclusão</a></li>
-            </ul>
-        </div>
+        <a class="navbar-brand fw-bold fs-5" href="#"><img class="cc-caracol-logo" src="../assets/img/caracol.svg" alt="" width="26" height="26" aria-hidden="true">🏁 Circuito Ferradura</a>
+        <span class="tag-versao">v2.0.24</span>
     </div>
 </nav>
 <main>
@@ -313,7 +323,7 @@
             Aprenda variáveis, operações e funções com um <strong>ábaco romano em Python</strong>,
             diretamente no terminal.
         </p>
-        <a href="https://circuito.caracore.com.br/download.html" class="btn btn-download btn-lg me-2">
+        <a href="index.html" class="btn btn-download btn-lg me-2">
             Instalar como aplicativo
         </a>
         <p class="mt-3" style="opacity:.75; font-size:.9rem;">
@@ -482,8 +492,9 @@
                 <div class="passo-instalacao">
                     <div class="passo-num">4</div>
                     <div>
-                        <strong>Estude offline</strong><br>
-                        <small class="text-muted">As 6 fases e os recursos ficam salvos no aparelho e abrem mesmo sem conexão.</small>
+                        <strong>Acesse o curso completo</strong><br>
+                        <small class="text-muted">Este demo cobre as Fases 1, 2, 3 e 6. O curso completo com 6 módulos está
+                            disponível como aplicativo web no celular e no computador.</small>
                     </div>
                 </div>
             </div>
@@ -494,13 +505,13 @@
 <!-- Requisitos -->
 <section class="py-4" style="background:#f0faf2;">
     <div class="container text-center">
-        <h3 class="mb-3 fw-bold" style="color: #0e5a28;">Requisitos</h3>
+        <h5 class="mb-3 fw-bold" style="color: var(--verde-pista);">Requisitos</h5>
         <div class="d-flex flex-wrap justify-content-center gap-3">
-            <span class="badge bg-secondary fs-6">Celular ou computador</span>
-            <span class="badge bg-secondary fs-6">Windows · Linux · macOS</span>
-            <span class="badge bg-secondary fs-6">Navegador moderno</span>
+            <span class="badge bg-secondary fs-6">🖥 Celular ou computador</span>
+            <span class="badge bg-secondary fs-6">📦 Windows · Linux · macOS</span>
+            <span class="badge bg-secondary fs-6">🐍 Python nos exercícios</span>
+            <span class="badge bg-secondary fs-6">⌨ Estudo offline</span>
         </div>
-        <p class="mt-3 mb-0">Funciona no celular e no computador, com estudo offline.</p>
     </div>
 </section>
 
@@ -513,31 +524,22 @@
             <span class="tag-versao ms-2">v2.0.24</span>
         </p>
         <p class="mb-0" style="font-size:.85rem;">
-            Produto: <em>aplicativo web para celular e computador</em> ·
+            Produto: <em>console demo</em> · Pacote: <code>circuito_ferradura</code> ·
             Cara Core © 2025–2026
         </p>
         <p class="mt-2 mb-0" style="font-size:.8rem;">
-            Instalação oficial: aplicativo web no celular e no computador, com estudo offline.
+            O curso instala como aplicativo web no celular e no computador e estuda offline.
         </p>
     </div>
-<p class="mb-0"><a href="privacidade.html">Política de Privacidade</a> · <button type="button" class="btn btn-link p-0 align-baseline" id="lgpd-preferencias">Preferências de privacidade</button></p>
 <div class="container">
-<aside class="cc-anuncio" data-cc-anuncio-pub="" aria-label="Espaço de anúncio">
+<aside class="cc-anuncio" data-cc-anuncio-pub="pub-1497735070111109" aria-label="Espaço de anúncio">
 <p class="cc-anuncio-rotulo">Espaço de anúncio</p>
-<p class="cc-anuncio-corpo">Este cartão é um espaço estático da casa, sem iframe e sem carregamento externo — nada de quadro quebrado no modo avião. O curso e o download continuam na <a href="https://download.caracore.com.br/download.html#circuito">Central de Downloads do Circuito Ferradura</a>.</p>
+<p class="cc-anuncio-corpo">Este cartão é o espaço reservado à monetização do circuito e leva o identificador do editor AdSense como dado (<code>data-cc-anuncio-pub</code>). A página pública só executa script do próprio site, portanto nenhum anúncio de terceiro é carregado aqui: o cartão permanece institucional, online e offline, sem iframe e sem quadro quebrado no modo avião. O caminho institucional continua valendo nos dois estados: <a href="https://download.caracore.com.br/download.html#circuito">Central de Downloads do Circuito Ferradura</a>.</p>
 </aside>
 </div>
 </footer>
 
-<script src="assets/js/bootstrap.bundle.min.js"></script>
-<div class="cc-i-foot">
-<p class="cc-i-foot-legal">Caracol Lab Escola e Aprendizado · marca educacional de Cara Core Informática · CNPJ 23.969.028/0001-37 · Campo Largo/PR</p>
-<p class="cc-i-foot-links"><a class="cc-i-backlink" href="../licenca-uso.html">Licença e uso</a><span class="cc-i-topbar-sep" aria-hidden="true">·</span><a class="cc-i-backlink" href="mailto:suporte@caracore.com.br">suporte@caracore.com.br</a></p>
-<p class="cc-i-foot-note">Circuito Ferradura: produto educacional em evolução. Uso pessoal gratuito; uso institucional mediante conversa e licença.</p>
-</div>
-    <script src="assets/js/pwa.js"></script>
+<script src="../assets/js/bootstrap.bundle.min.js"></script>
+<script src="../assets/js/pwa.js"></script>
 </body>
 </html>
-
-
-

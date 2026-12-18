@@ -6,19 +6,27 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <link rel="icon" href="../assets/images/favicon.ico" type="image/x-icon">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#1a7a3c">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Ferradura">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" type="image/png" sizes="192x192" href="../assets/icons/icon-192.png">
+    <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
     <title>Fase 5: A Grande Corrida — Circuito Ferradura</title>
-    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="../assets/css/caracore-core-typography.css">
-  <link rel="stylesheet" href="../assets/css/caracore-institutional-components.css">
+    <link href="../assets/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="icon" href="../assets/images/favicon.ico" type="image/x-icon">
   <link rel="stylesheet" href="../assets/css/caracore-institutional-theme.css">
   <link rel="stylesheet" href="../assets/css/natal-2026.css">
+  <link rel="stylesheet" href="/assets/css/caracore-core-typography.css">
+  <link rel="stylesheet" href="/assets/css/caracore-institutional-components.css">
+    <link rel="canonical" href="https://circuito.caracore.com.br/curso/fase_05.html">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'">
     <meta name="description" content="Fase 5 do Circuito Ferradura: OAuth 2.0 com PKCE, OIDC, nonce e validação de JWT com a biblioteca PyJWT.">
-    <link rel="canonical" href="https://circuito.caracore.com.br/curso/fase_05.html">
-        <meta property="og:site_name" content="Circuito Ferradura — Caracol Lab Escola e Aprendizado">
+    <meta property="og:site_name" content="Circuito Ferradura — Caracol Lab Escola e Aprendizado">
     <meta property="og:locale" content="pt_BR">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Fase 5: A Grande Corrida — Circuito Ferradura">
@@ -27,62 +35,80 @@
     <meta property="og:image" content="https://circuito.caracore.com.br/curso/assets/img/imagem_inicial.webp">
     <meta property="og:image:alt" content="Caracol Lab Escola e Aprendizado — Circuito Ferradura">
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-    "@context": "https://schema.org",
-    "@graph": [
-    {
-    "@type": "Course",
-    "name": "Fase 5: A Grande Corrida — Circuito Ferradura",
-    "description": "Fase 5 do Circuito Ferradura: OAuth 2.0 com PKCE, OIDC, nonce e validação de JWT com a biblioteca PyJWT.",
-    "url": "https://circuito.caracore.com.br/curso/fase_05.html",
-    "inLanguage": "pt-BR",
-    "isAccessibleForFree": true,
-    "teaches": [
-    "Ábaco romano",
-    "Lógica",
-    "Python"
-    ],
-    "provider": {
-    "@id": "https://caracore.com.br/#organizacao"
-    }
+      "@type": "Course",
+      "name": "Fase 5: A Grande Corrida — Circuito Ferradura",
+      "description": "Fase 5 do Circuito Ferradura: OAuth 2.0 com PKCE, OIDC, nonce e validação de JWT com a biblioteca PyJWT.",
+      "url": "https://circuito.caracore.com.br/curso/fase_05.html",
+      "inLanguage": "pt-BR",
+      "isAccessibleForFree": true,
+      "teaches": [
+        "Ábaco romano",
+        "Lógica",
+        "Python"
+      ],
+      "provider": {
+        "@id": "https://caracol.caracore.com.br/#organizacao"
+      }
     },
     {
-    "@type": "Organization",
-    "@id": "https://caracore.com.br/#organizacao",
-    "name": "Cara Core Informática",
-    "alternateName": "Caracol Lab Escola e Aprendizado",
-    "url": "https://caracore.com.br/",
-    "logo": "https://circuito.caracore.com.br/assets/img/caracol.svg",
-    "email": "suporte@caracore.com.br",
-    "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Campo Largo",
-    "addressRegion": "PR",
-    "addressCountry": "BR"
+      "@type": "Organization",
+      "@id": "https://caracol.caracore.com.br/#organizacao",
+      "name": "Caracol Lab Escola e Aprendizado",
+      "url": "https://caracol.caracore.com.br/",
+      "logo": "https://circuito.caracore.com.br/assets/img/caracol.svg",
+      "parentOrganization": {
+        "@id": "https://caracore.com.br/#organizacao"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://caracore.com.br/#organizacao",
+      "name": "Cara Core Informática",
+      "url": "https://caracore.com.br/",
+      "logo": "https://circuito.caracore.com.br/assets/img/caracol.svg",
+      "description": "Empresa de suporte do produto: canal por WhatsApp, Telegram e e-mail. O produto pertence ao Caracol Lab Escola e Aprendizado.",
+      "email": "suporte@caracore.com.br",
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "telephone": "+5541999097797",
+          "availableLanguage": [
+            "pt-BR"
+          ]
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "suporte@caracore.com.br",
+          "availableLanguage": [
+            "pt-BR"
+          ]
+        }
+      ],
+      "sameAs": [
+        "https://t.me/chmulato"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Campo Largo",
+        "addressRegion": "PR",
+        "addressCountry": "BR"
+      }
     }
-    }
-    ]
-    }
-    </script>
-        <link rel="manifest" href="manifest.webmanifest">
-    <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"Organization","name":"Caracol Lab Escola e Aprendizado","alternateName":"Caracol Lab","url":"https://circuito.caracore.com.br/","logo":"https://circuito.caracore.com.br/assets/img/caracol.svg","brand":{"@type":"Brand","name":"Caracol Lab Escola e Aprendizado"},"parentOrganization":{"@type":"Organization","name":"Cara Core Informática","identifier":"CNPJ 23.969.028/0001-37","address":{"@type":"PostalAddress","addressLocality":"Campo Largo","addressRegion":"PR","addressCountry":"BR"}},"publisher":{"@type":"Organization","name":"Cara Core Informática"}}
+  ]
+}
     </script>
 </head>
 <body>
-<nav class="cc-i-topbar" aria-label="Navegação institucional">
-<a class="cc-i-backlink cc-i-brand" href="https://caracol.caracore.com.br/"><img class="cc-i-brand-logo" src="../assets/img/caracol.svg" alt="" aria-hidden="true" width="28" height="19">Caracol Lab Escola e Aprendizado</a>
-<span class="cc-i-topbar-sep" aria-hidden="true">·</span>
-<a class="cc-i-backlink" href="https://caracore.com.br/">Cara Core Informática</a>
-<span class="cc-i-topbar-sep" aria-hidden="true">·</span>
-<a class="cc-i-backlink" href="https://caracore.com.br/portfolio.html" rel="noopener">Portfólio</a>
-<span class="cc-i-topbar-sep" aria-hidden="true">·</span>
-<a class="cc-i-backlink" href="https://download.caracore.com.br/download.html#circuito" rel="noopener">Central de Downloads</a>
-</nav>
 
 <nav class="navbar navbar-expand-lg navbar-dark">
     <div class="container">
-        <a class="navbar-brand" href="index.html"><img class="cc-caracol-logo" src="assets/img/caracol.svg" alt="" width="26" height="26" aria-hidden="true">🏁 Circuito Ferradura<span class="tag-versao">v2.0.24</span></a>
+        <a class="navbar-brand" href="index.html"><img class="cc-caracol-logo" src="../assets/img/caracol.svg" alt="" width="26" height="26" aria-hidden="true">🏁 Circuito Ferradura<span class="tag-versao">v2.0.24</span></a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -90,7 +116,7 @@
             <ul class="navbar-nav ms-auto">
                 <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
                 <li class="nav-item dropdown">
-                    <button type="button" class="nav-link dropdown-toggle active" id="navFases" data-bs-toggle="dropdown">Fases</button>
+                    <a class="nav-link dropdown-toggle active" href="#" id="navFases" role="button" data-bs-toggle="dropdown">Fases</a>
                     <ul class="dropdown-menu" aria-labelledby="navFases">
                         <li><a class="dropdown-item" href="fase_01.html">Fase 1 — O Terreno Vazio</a></li>
                         <li><a class="dropdown-item" href="fase_02.html">Fase 2 — A Curva da Paineira</a></li>
@@ -101,7 +127,7 @@
                     </ul>
                 </li>
                 <li class="nav-item"><a class="nav-link" href="mundo_do_conhecimento.html">Pista</a></li>
-                <li class="nav-item"><a class="nav-link" href="conclusao.html">Registro de conclusão</a></li>
+                <li class="nav-item"><a class="nav-link" href="conclusao.html">Certificado</a></li>
             </ul>
         </div>
     </div>
@@ -127,7 +153,7 @@
 
             <img src="assets/img/imagem_modulo_05.webp"
                  alt="Fase 5 — A Grande Corrida · OAuth 2.0, OIDC e JWT"
-                 class="img-fase" width="1536" height="1024" loading="lazy">
+                 class="img-fase">
 
             <div id="progress-indicator" class="alert">Progresso: 0/8 (0%)</div>
 
@@ -135,7 +161,7 @@
                 <h2>Objetivos da Fase</h2>
                 <div class="row mt-4">
                     <div class="col-md-6">
-                        <h3>O que você vai aprender:</h3>
+                        <h4>O que você vai aprender:</h4>
                         <ul>
                             <li>OAuth 2.0: fluxo de autorização passo a passo</li>
                             <li>OIDC (OpenID Connect): identidade sobre OAuth</li>
@@ -143,21 +169,21 @@
                             <li>Scopes, claims e o princípio do menor privilégio</li>
                             <li>Diferença entre autenticação e autorização</li>
                             <li>Provedores OIDC: Google, GitHub, Microsoft</li>
-                            <li>Biblioteca <code>PyJWT</code> para JWT em Python</li>
+                            <li>Biblioteca <code>python-jose</code> para JWT em Python</li>
                         </ul>
                     </div>
                     <div class="col-md-6">
-                        <h3>O que você vai criar:</h3>
+                        <h4>O que você vai criar:</h4>
                         <ul>
                             <li>Decodificador de JWT manual (base64url)</li>
                             <li>Simulador do fluxo OAuth 2.0</li>
-                            <li>Validador de token OIDC com <code>PyJWT</code></li>
+                            <li>Validador de token OIDC com <code>python-jose</code></li>
                             <li>Dashboard HTTP com rota protegida</li>
                         </ul>
                     </div>
                 </div>
                 <div class="alert-ferradura mt-4">
-                    <h3>🏰 Convite ao Reino OIDC</h3>
+                    <h4>🏰 Convite ao Reino OIDC</h4>
                     <p>
                         Para reforçar OAuth 2.0, OIDC e JWT com uma narrativa complementar,
                         visite o Reino OIDC antes de seguir para o projeto da fase.
@@ -179,7 +205,7 @@
                 </p>
 
                 <div class="alert-palotina">
-                    <h3>🔑 Fluxo Authorization Code</h3>
+                    <h4>🔑 Fluxo Authorization Code</h4>
                     <ol class="mb-0">
                         <li><strong>Usuário</strong> clica em "Entrar com Google"</li>
                         <li><strong>App</strong> gera um <code>code_verifier</code> secreto e envia só o <code>code_challenge</code> (S256): assim um código interceptado não pode ser trocado por outra pessoa</li>
@@ -218,13 +244,10 @@ params = {
     "code_challenge_method": "S256",
     "nonce": nonce,
 }
-import json
-import urllib.request
-descoberta = json.load(urllib.request.urlopen(
-    "https://accounts.google.com/.well-known/openid-configuration"
-))
-authorization_endpoint = descoberta["authorization_endpoint"]
-url = authorization_endpoint + "?" + urllib.parse.urlencode(params)
+url = (
+    "https://accounts.google.com/o/oauth2/auth?"
+    + urllib.parse.urlencode(params)
+)
 <span class="prompt">print</span>(f"→ Redirecionar para:\n{url}")
 
 troca = {
@@ -252,10 +275,10 @@ troca = {
 <span class="prompt">import</span> base64
 <span class="prompt">import</span> json
 
-<span class="prompt">def</span> decodificar_jwt(token: str) -&gt; dict:
+<span class="prompt">def</span> decodificar_jwt(token: str) -> dict:
     partes = token.split(".")
 
-    <span class="prompt">def</span> decode_b64(valor: str) -&gt; dict:
+    <span class="prompt">def</span> decode_b64(valor: str) -> dict:
         padding = "=" * (-len(valor) % 4)
         dados = base64.urlsafe_b64decode(valor + padding)
         <span class="prompt">return</span> json.loads(dados)
@@ -269,19 +292,14 @@ troca = {
         "assinatura": partes[2][:20] + "...",
     }
 
-<span class="comment"># Exemplo com PyJWT (validação com a chave publicada)</span>
-<span class="prompt">import</span> jwt
-jwks = jwt.PyJWKClient(jwks_uri)
-key = jwks.get_signing_key_from_jwt(token).key
+<span class="comment"># Exemplo com python-jose (validação com chave pública)</span>
+<span class="prompt">from</span> jose <span class="prompt">import</span> jwt
 claims = jwt.decode(
     token,
-    key,
+    chave_publica,
     algorithms=["RS256"],
     audience=CLIENT_ID,
-    issuer=ISSUER,
 )
-<span class="prompt">if</span> claims.get("nonce") != nonce_enviado:
-    <span class="prompt">raise</span> ValueError("nonce não confere, recusado")
 <span class="prompt">print</span>(f"Bem-vindo, {claims['name']}!")</code></pre>
             </div>
 
@@ -311,7 +329,7 @@ id_token_payload = {
 <span class="prompt">def</span> piloto_autenticado(
     claims: dict,
     assinatura_valida: bool,
-) -&gt; bool:
+) -> bool:
     <span class="comment"># assinatura conferida com a chave publicada em jwks_uri</span>
     <span class="prompt">if not</span> assinatura_valida:
         <span class="prompt">raise</span> ValueError(
@@ -325,7 +343,7 @@ id_token_payload = {
         <span class="prompt">raise</span> ValueError(
             "aud errado: token emitido para outra aplicação, recusado"
         )
-    <span class="prompt">if</span> claims.get("exp", 0) &lt;= time.time():
+    <span class="prompt">if</span> claims.get("exp", 0) <= time.time():
         <span class="prompt">raise</span> ValueError("token expirado, recusado")
     <span class="prompt">if</span> claims.get("nonce") != nonce_enviado:
         <span class="prompt">raise</span> ValueError("nonce não confere, recusado")
@@ -354,7 +372,7 @@ token_recusado = dict(
                 <div class="checklist-item"><input type="checkbox" id="f5-1"><label for="f5-1">Expliquei os passos do fluxo Authorization Code, incluindo PKCE e nonce, para alguém</label></div>
                 <div class="checklist-item"><input type="checkbox" id="f5-2"><label for="f5-2">Construí a URL de autorização OAuth 2.0 dinamicamente</label></div>
                 <div class="checklist-item"><input type="checkbox" id="f5-3"><label for="f5-3">Decodifiquei manualmente o header e payload de um JWT real</label></div>
-                <div class="checklist-item"><input type="checkbox" id="f5-4"><label for="f5-4">Validei um JWT com <code>PyJWT</code> e verifiquei as claims</label></div>
+                <div class="checklist-item"><input type="checkbox" id="f5-4"><label for="f5-4">Validei um JWT com <code>python-jose</code> e verifiquei as claims</label></div>
                 <div class="checklist-item"><input type="checkbox" id="f5-5"><label for="f5-5">Identifiquei as diferenças entre OAuth 2.0 e OIDC</label></div>
                 <div class="checklist-item"><input type="checkbox" id="f5-6"><label for="f5-6">Implementei <code>piloto_autenticado()</code> conferindo assinatura, iss, aud, exp e nonce</label></div>
                 <div class="checklist-item"><input type="checkbox" id="f5-7"><label for="f5-7">Criei uma rota HTTP protegida que exige Bearer token</label></div>
@@ -362,11 +380,11 @@ token_recusado = dict(
             </div>
 
             <div class="alert-terra">
-                <h3>🔐 Projeto da Fase 5</h3>
+                <h4>🔐 Projeto da Fase 5</h4>
                 <p class="mb-0">
                     Crie um micro-servidor Flask com duas rotas: <code>/login</code> (redireciona para Google OAuth)
                     e <code>/dashboard</code> (protegida — exige <code>id_token</code> válido na sessão).
-                    Use <code>PyJWT</code> para validar o token e exiba o nome do piloto autenticado.
+                    Use <code>python-jose</code> para validar o token e exiba o nome do piloto autenticado.
                 </p>
             </div>
 
@@ -387,11 +405,10 @@ token_recusado = dict(
             <div class="col-md-6 text-end"><p><a href="index.html">← Voltar ao início</a></p></div>
         </div>
     </div>
-<p class="mb-0"><a href="privacidade.html">Política de Privacidade</a> · <button type="button" class="btn btn-link p-0 align-baseline" id="lgpd-preferencias">Preferências de privacidade</button></p>
 <div class="container">
-<aside class="cc-anuncio" data-cc-anuncio-pub="" aria-label="Espaço de anúncio">
+<aside class="cc-anuncio" data-cc-anuncio-pub="pub-1497735070111109" aria-label="Espaço de anúncio">
 <p class="cc-anuncio-rotulo">Espaço de anúncio</p>
-<p class="cc-anuncio-corpo">Este cartão é um espaço estático da casa, sem iframe e sem carregamento externo — nada de quadro quebrado no modo avião. O curso e o download continuam na <a href="https://download.caracore.com.br/download.html#circuito">Central de Downloads do Circuito Ferradura</a>.</p>
+<p class="cc-anuncio-corpo">Este cartão é o espaço reservado à monetização do circuito e leva o identificador do editor AdSense como dado (<code>data-cc-anuncio-pub</code>). A página pública só executa script do próprio site, portanto nenhum anúncio de terceiro é carregado aqui: o cartão permanece institucional, online e offline, sem iframe e sem quadro quebrado no modo avião. O caminho institucional continua valendo nos dois estados: <a href="https://download.caracore.com.br/download.html#circuito">Central de Downloads do Circuito Ferradura</a>.</p>
 </aside>
 </div>
 </footer>
@@ -408,16 +425,8 @@ token_recusado = dict(
     </div>
 </div>
 
-<script src="assets/js/bootstrap.bundle.min.js"></script>
-<script src="assets/js/scripts.js"></script>
-<div class="cc-i-foot">
-<p class="cc-i-foot-legal">Caracol Lab Escola e Aprendizado · marca educacional de Cara Core Informática · CNPJ 23.969.028/0001-37 · Campo Largo/PR</p>
-<p class="cc-i-foot-links"><a class="cc-i-backlink" href="../licenca-uso.html">Licença e uso</a><span class="cc-i-topbar-sep" aria-hidden="true">·</span><a class="cc-i-backlink" href="mailto:suporte@caracore.com.br">suporte@caracore.com.br</a></p>
-<p class="cc-i-foot-note">Circuito Ferradura: produto educacional em evolução. Uso pessoal gratuito; uso institucional mediante conversa e licença.</p>
-</div>
-    <script src="assets/js/pwa.js"></script>
+<script src="../assets/js/bootstrap.bundle.min.js"></script>
+<script src="../assets/js/scripts.js"></script>
+<script src="../assets/js/pwa.js"></script>
 </body>
 </html>
-
-
-

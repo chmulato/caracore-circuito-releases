@@ -6,19 +6,27 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <link rel="icon" href="../assets/images/favicon.ico" type="image/x-icon">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#1a7a3c">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Ferradura">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" type="image/png" sizes="192x192" href="../assets/icons/icon-192.png">
+    <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
     <title>Fase 4: A Subida de Recuperação — Circuito Ferradura</title>
-    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="../assets/css/caracore-core-typography.css">
-  <link rel="stylesheet" href="../assets/css/caracore-institutional-components.css">
+    <link href="../assets/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="icon" href="../assets/images/favicon.ico" type="image/x-icon">
   <link rel="stylesheet" href="../assets/css/caracore-institutional-theme.css">
   <link rel="stylesheet" href="../assets/css/natal-2026.css">
+  <link rel="stylesheet" href="/assets/css/caracore-core-typography.css">
+  <link rel="stylesheet" href="/assets/css/caracore-institutional-components.css">
+    <link rel="canonical" href="https://circuito.caracore.com.br/curso/fase_04.html">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'">
     <meta name="description" content="Fase 4 do Circuito Ferradura: o treino fica separado do teste e a acurácia é medida em dados ainda não vistos.">
-    <link rel="canonical" href="https://circuito.caracore.com.br/curso/fase_04.html">
-        <meta property="og:site_name" content="Circuito Ferradura — Caracol Lab Escola e Aprendizado">
+    <meta property="og:site_name" content="Circuito Ferradura — Caracol Lab Escola e Aprendizado">
     <meta property="og:locale" content="pt_BR">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Fase 4: A Subida de Recuperação — Circuito Ferradura">
@@ -27,62 +35,80 @@
     <meta property="og:image" content="https://circuito.caracore.com.br/curso/assets/img/imagem_inicial.webp">
     <meta property="og:image:alt" content="Caracol Lab Escola e Aprendizado — Circuito Ferradura">
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-    "@context": "https://schema.org",
-    "@graph": [
-    {
-    "@type": "Course",
-    "name": "Fase 4: A Subida de Recuperação — Circuito Ferradura",
-    "description": "Fase 4 do Circuito Ferradura: o treino fica separado do teste e a acurácia é medida em dados ainda não vistos.",
-    "url": "https://circuito.caracore.com.br/curso/fase_04.html",
-    "inLanguage": "pt-BR",
-    "isAccessibleForFree": true,
-    "teaches": [
-    "Ábaco romano",
-    "Lógica",
-    "Python"
-    ],
-    "provider": {
-    "@id": "https://caracore.com.br/#organizacao"
-    }
+      "@type": "Course",
+      "name": "Fase 4: A Subida de Recuperação — Circuito Ferradura",
+      "description": "Fase 4 do Circuito Ferradura: o treino fica separado do teste e a acurácia é medida em dados ainda não vistos.",
+      "url": "https://circuito.caracore.com.br/curso/fase_04.html",
+      "inLanguage": "pt-BR",
+      "isAccessibleForFree": true,
+      "teaches": [
+        "Ábaco romano",
+        "Lógica",
+        "Python"
+      ],
+      "provider": {
+        "@id": "https://caracol.caracore.com.br/#organizacao"
+      }
     },
     {
-    "@type": "Organization",
-    "@id": "https://caracore.com.br/#organizacao",
-    "name": "Cara Core Informática",
-    "alternateName": "Caracol Lab Escola e Aprendizado",
-    "url": "https://caracore.com.br/",
-    "logo": "https://circuito.caracore.com.br/assets/img/caracol.svg",
-    "email": "suporte@caracore.com.br",
-    "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Campo Largo",
-    "addressRegion": "PR",
-    "addressCountry": "BR"
+      "@type": "Organization",
+      "@id": "https://caracol.caracore.com.br/#organizacao",
+      "name": "Caracol Lab Escola e Aprendizado",
+      "url": "https://caracol.caracore.com.br/",
+      "logo": "https://circuito.caracore.com.br/assets/img/caracol.svg",
+      "parentOrganization": {
+        "@id": "https://caracore.com.br/#organizacao"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://caracore.com.br/#organizacao",
+      "name": "Cara Core Informática",
+      "url": "https://caracore.com.br/",
+      "logo": "https://circuito.caracore.com.br/assets/img/caracol.svg",
+      "description": "Empresa de suporte do produto: canal por WhatsApp, Telegram e e-mail. O produto pertence ao Caracol Lab Escola e Aprendizado.",
+      "email": "suporte@caracore.com.br",
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "telephone": "+5541999097797",
+          "availableLanguage": [
+            "pt-BR"
+          ]
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "suporte@caracore.com.br",
+          "availableLanguage": [
+            "pt-BR"
+          ]
+        }
+      ],
+      "sameAs": [
+        "https://t.me/chmulato"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Campo Largo",
+        "addressRegion": "PR",
+        "addressCountry": "BR"
+      }
     }
-    }
-    ]
-    }
-    </script>
-        <link rel="manifest" href="manifest.webmanifest">
-    <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"Organization","name":"Caracol Lab Escola e Aprendizado","alternateName":"Caracol Lab","url":"https://circuito.caracore.com.br/","logo":"https://circuito.caracore.com.br/assets/img/caracol.svg","brand":{"@type":"Brand","name":"Caracol Lab Escola e Aprendizado"},"parentOrganization":{"@type":"Organization","name":"Cara Core Informática","identifier":"CNPJ 23.969.028/0001-37","address":{"@type":"PostalAddress","addressLocality":"Campo Largo","addressRegion":"PR","addressCountry":"BR"}},"publisher":{"@type":"Organization","name":"Cara Core Informática"}}
+  ]
+}
     </script>
 </head>
 <body>
-<nav class="cc-i-topbar" aria-label="Navegação institucional">
-<a class="cc-i-backlink cc-i-brand" href="https://caracol.caracore.com.br/"><img class="cc-i-brand-logo" src="../assets/img/caracol.svg" alt="" aria-hidden="true" width="28" height="19">Caracol Lab Escola e Aprendizado</a>
-<span class="cc-i-topbar-sep" aria-hidden="true">·</span>
-<a class="cc-i-backlink" href="https://caracore.com.br/">Cara Core Informática</a>
-<span class="cc-i-topbar-sep" aria-hidden="true">·</span>
-<a class="cc-i-backlink" href="https://caracore.com.br/portfolio.html" rel="noopener">Portfólio</a>
-<span class="cc-i-topbar-sep" aria-hidden="true">·</span>
-<a class="cc-i-backlink" href="https://download.caracore.com.br/download.html#circuito" rel="noopener">Central de Downloads</a>
-</nav>
 
 <nav class="navbar navbar-expand-lg navbar-dark">
     <div class="container">
-        <a class="navbar-brand" href="index.html"><img class="cc-caracol-logo" src="assets/img/caracol.svg" alt="" width="26" height="26" aria-hidden="true">🏁 Circuito Ferradura<span class="tag-versao">v2.0.24</span></a>
+        <a class="navbar-brand" href="index.html"><img class="cc-caracol-logo" src="../assets/img/caracol.svg" alt="" width="26" height="26" aria-hidden="true">🏁 Circuito Ferradura<span class="tag-versao">v2.0.24</span></a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -90,7 +116,7 @@
             <ul class="navbar-nav ms-auto">
                 <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
                 <li class="nav-item dropdown">
-                    <button type="button" class="nav-link dropdown-toggle active" id="navFases" data-bs-toggle="dropdown">Fases</button>
+                    <a class="nav-link dropdown-toggle active" href="#" id="navFases" role="button" data-bs-toggle="dropdown">Fases</a>
                     <ul class="dropdown-menu" aria-labelledby="navFases">
                         <li><a class="dropdown-item" href="fase_01.html">Fase 1 — O Terreno Vazio</a></li>
                         <li><a class="dropdown-item" href="fase_02.html">Fase 2 — A Curva da Paineira</a></li>
@@ -101,7 +127,7 @@
                     </ul>
                 </li>
                 <li class="nav-item"><a class="nav-link" href="mundo_do_conhecimento.html">Pista</a></li>
-                <li class="nav-item"><a class="nav-link" href="conclusao.html">Registro de conclusão</a></li>
+                <li class="nav-item"><a class="nav-link" href="conclusao.html">Certificado</a></li>
             </ul>
         </div>
     </div>
@@ -128,7 +154,7 @@
 
             <img src="assets/img/imagem_modulo_04.webp"
                  alt="Fase 4 — A Subida de Recuperação · IA e Machine Learning"
-                 class="img-fase" width="1536" height="1024" loading="lazy">
+                 class="img-fase">
 
             <div id="progress-indicator" class="alert">Progresso: 0/8 (0%)</div>
 
@@ -136,7 +162,7 @@
                 <h2>Objetivos da Fase</h2>
                 <div class="row mt-4">
                     <div class="col-md-6">
-                        <h3>O que você vai aprender:</h3>
+                        <h4>O que você vai aprender:</h4>
                         <ul>
                             <li>O que é Machine Learning e quando usá-lo</li>
                             <li>Árvores de decisão com scikit-learn</li>
@@ -148,7 +174,7 @@
                         </ul>
                     </div>
                     <div class="col-md-6">
-                        <h3>O que você vai criar:</h3>
+                        <h4>O que você vai criar:</h4>
                         <ul>
                             <li>Modelo de classificação de corredores</li>
                             <li>Preditor de resultado do salto (buraco/voo)</li>
@@ -167,14 +193,14 @@
                     uma máquina a decidir.
                 </p>
                 <div class="alert-palotina">
-                    <h3>📊 Dados de treino do Circuito Ferradura</h3>
+                    <h4>📊 Dados de treino do Circuito Ferradura</h4>
                     <p class="mb-0">
                         <strong>Features (entradas):</strong> [velocidade, peso, inclinação_rampa]<br>
                         <strong>Label (saída):</strong> 0 = BURACO, 1 = QUASE, 2 = VOOU, 3 = LENDÁRIO
                     </p>
                 </div>
                 <pre class="console-block code-python"><code class="language-python"><span class="comment"># Dataset do Circuito Ferradura — corridas históricas</span>
-X = [
+X_treino = [
     [4.5, 65, 15],   <span class="comment"># velocidade, peso (kg), inclinação (°)</span>
     [7.0, 70, 20],
     [9.5, 60, 25],
@@ -184,31 +210,35 @@ X = [
     [6.5, 72, 18],
     [12.0, 58, 35],
 ]
-y = [0, 1, 2, 3, 0, 2, 1, 3]  <span class="comment"># BURACO, QUASE, VOOU, LENDÁRIO</span>
+y_treino = [0, 1, 2, 3, 0, 2, 1, 3]  <span class="comment"># BURACO, QUASE, VOOU, LENDÁRIO</span>
 
 CLASSES = ["BURACO", "QUASE", "VOOU", "LENDÁRIO"]</code></pre>
             </div>
 
             <div class="content-section">
                 <h2>4.2 — Treinando o Modelo</h2>
-                <pre class="console-block code-python"><code class="language-python"><span class="prompt">from</span> sklearn.model_selection <span class="prompt">import</span> train_test_split
-<span class="prompt">from</span> sklearn.tree <span class="prompt">import</span> DecisionTreeClassifier
+                <pre class="console-block code-python"><code class="language-python"><span class="prompt">from</span> sklearn.tree <span class="prompt">import</span> DecisionTreeClassifier
 <span class="prompt">from</span> sklearn.metrics <span class="prompt">import</span> accuracy_score
 
-X_treino, X_teste, y_treino, y_teste = train_test_split(
-    X, y, test_size=0.25, random_state=42
-)
+<span class="comment"># Treinar a árvore de decisão</span>
 modelo = DecisionTreeClassifier(
     max_depth=4, random_state=42
 )
 modelo.fit(X_treino, y_treino)
 
+<span class="comment"># Prever resultado para um novo piloto</span>
 novo_piloto = [[8.0, 67, 21]]
 predicao = modelo.predict(novo_piloto)
 <span class="prompt">print</span>(f"Resultado previsto: {CLASSES[predicao[0]]}")
+<span class="result">Resultado previsto: VOOU</span>
 
-precisao = accuracy_score(y_teste, modelo.predict(X_teste))
-<span class="prompt">print</span>(f"Acurácia no teste: {precisao:.0%}")</code></pre>
+<span class="comment"># Acurácia no conjunto de treino</span>
+precisao = accuracy_score(
+    y_treino,
+    modelo.predict(X_treino),
+)
+<span class="prompt">print</span>(f"Acurácia: {precisao:.0%}")
+<span class="result">Acurácia: 100%</span></code></pre>
             </div>
 
             <div class="content-section">
@@ -227,7 +257,7 @@ precisao = accuracy_score(y_teste, modelo.predict(X_teste))
         velocidade: float,
         peso: float,
         inclinacao: float,
-    ) -&gt; str:
+    ) -> str:
         entrada = [[velocidade, peso, inclinacao]]
         codigo = self.modelo.predict(entrada)[0]
         resultado = self.classes[codigo]
@@ -260,7 +290,7 @@ bot = BotFerradura(modelo, CLASSES)
             </div>
 
             <div class="alert-terra">
-                <h3>🤖 Projeto da Fase 4</h3>
+                <h4>🤖 Projeto da Fase 4</h4>
                 <p class="mb-0">
                     Expanda o dataset para 20 corridas, separe 80% para treino e 20% para teste real,
                     avalie a acurácia no conjunto de teste, e ajuste o <code>max_depth</code> para encontrar
@@ -285,11 +315,10 @@ bot = BotFerradura(modelo, CLASSES)
             <div class="col-md-6 text-end"><p><a href="index.html">← Voltar ao início</a></p></div>
         </div>
     </div>
-<p class="mb-0"><a href="privacidade.html">Política de Privacidade</a> · <button type="button" class="btn btn-link p-0 align-baseline" id="lgpd-preferencias">Preferências de privacidade</button></p>
 <div class="container">
-<aside class="cc-anuncio" data-cc-anuncio-pub="" aria-label="Espaço de anúncio">
+<aside class="cc-anuncio" data-cc-anuncio-pub="pub-1497735070111109" aria-label="Espaço de anúncio">
 <p class="cc-anuncio-rotulo">Espaço de anúncio</p>
-<p class="cc-anuncio-corpo">Este cartão é um espaço estático da casa, sem iframe e sem carregamento externo — nada de quadro quebrado no modo avião. O curso e o download continuam na <a href="https://download.caracore.com.br/download.html#circuito">Central de Downloads do Circuito Ferradura</a>.</p>
+<p class="cc-anuncio-corpo">Este cartão é o espaço reservado à monetização do circuito e leva o identificador do editor AdSense como dado (<code>data-cc-anuncio-pub</code>). A página pública só executa script do próprio site, portanto nenhum anúncio de terceiro é carregado aqui: o cartão permanece institucional, online e offline, sem iframe e sem quadro quebrado no modo avião. O caminho institucional continua valendo nos dois estados: <a href="https://download.caracore.com.br/download.html#circuito">Central de Downloads do Circuito Ferradura</a>.</p>
 </aside>
 </div>
 </footer>
@@ -306,15 +335,8 @@ bot = BotFerradura(modelo, CLASSES)
     </div>
 </div>
 
-<script src="assets/js/bootstrap.bundle.min.js"></script>
-<script src="assets/js/scripts.js"></script>
-<div class="cc-i-foot">
-<p class="cc-i-foot-legal">Caracol Lab Escola e Aprendizado · marca educacional de Cara Core Informática · CNPJ 23.969.028/0001-37 · Campo Largo/PR</p>
-<p class="cc-i-foot-links"><a class="cc-i-backlink" href="../licenca-uso.html">Licença e uso</a><span class="cc-i-topbar-sep" aria-hidden="true">·</span><a class="cc-i-backlink" href="mailto:suporte@caracore.com.br">suporte@caracore.com.br</a></p>
-<p class="cc-i-foot-note">Circuito Ferradura: produto educacional em evolução. Uso pessoal gratuito; uso institucional mediante conversa e licença.</p>
-</div>
-    <script src="assets/js/pwa.js"></script>
+<script src="../assets/js/bootstrap.bundle.min.js"></script>
+<script src="../assets/js/scripts.js"></script>
+<script src="../assets/js/pwa.js"></script>
 </body>
 </html>
-
-

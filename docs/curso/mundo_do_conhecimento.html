@@ -6,19 +6,25 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <link rel="icon" href="../assets/images/favicon.ico" type="image/x-icon">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#1a7a3c">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Ferradura">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" type="image/png" sizes="192x192" href="../assets/icons/icon-192.png">
+    <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
     <title>Pista do Conhecimento — Circuito Ferradura</title>
-    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="../assets/css/caracore-core-typography.css">
-  <link rel="stylesheet" href="../assets/css/caracore-institutional-components.css">
+    <link href="../assets/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="icon" href="../assets/images/favicon.ico" type="image/x-icon">
   <link rel="stylesheet" href="../assets/css/caracore-institutional-theme.css">
   <link rel="stylesheet" href="../assets/css/natal-2026.css">
+    <link rel="canonical" href="https://circuito.caracore.com.br/curso/mundo_do_conhecimento.html">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'">
     <meta name="description" content="Pista do conhecimento do Circuito Ferradura: perguntas para revisar as seis fases antes do registro de conclusão.">
-    <link rel="canonical" href="https://circuito.caracore.com.br/curso/mundo_do_conhecimento.html">
-        <meta property="og:site_name" content="Circuito Ferradura — Caracol Lab Escola e Aprendizado">
+    <meta property="og:site_name" content="Circuito Ferradura — Caracol Lab Escola e Aprendizado">
     <meta property="og:locale" content="pt_BR">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Pista do Conhecimento — Circuito Ferradura">
@@ -27,62 +33,80 @@
     <meta property="og:image" content="https://circuito.caracore.com.br/curso/assets/img/imagem_inicial.webp">
     <meta property="og:image:alt" content="Caracol Lab Escola e Aprendizado — Circuito Ferradura">
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-    "@context": "https://schema.org",
-    "@graph": [
-    {
-    "@type": "Course",
-    "name": "Pista do Conhecimento — Circuito Ferradura",
-    "description": "Pista do conhecimento do Circuito Ferradura: perguntas para revisar as seis fases antes do registro de conclusão.",
-    "url": "https://circuito.caracore.com.br/curso/mundo_do_conhecimento.html",
-    "inLanguage": "pt-BR",
-    "isAccessibleForFree": true,
-    "teaches": [
-    "Ábaco romano",
-    "Lógica",
-    "Python"
-    ],
-    "provider": {
-    "@id": "https://caracore.com.br/#organizacao"
-    }
+      "@type": "Course",
+      "name": "Pista do Conhecimento — Circuito Ferradura",
+      "description": "Pista do conhecimento do Circuito Ferradura: perguntas para revisar as seis fases antes do registro de conclusão.",
+      "url": "https://circuito.caracore.com.br/curso/mundo_do_conhecimento.html",
+      "inLanguage": "pt-BR",
+      "isAccessibleForFree": true,
+      "teaches": [
+        "Ábaco romano",
+        "Lógica",
+        "Python"
+      ],
+      "provider": {
+        "@id": "https://caracol.caracore.com.br/#organizacao"
+      }
     },
     {
-    "@type": "Organization",
-    "@id": "https://caracore.com.br/#organizacao",
-    "name": "Cara Core Informática",
-    "alternateName": "Caracol Lab Escola e Aprendizado",
-    "url": "https://caracore.com.br/",
-    "logo": "https://circuito.caracore.com.br/assets/img/caracol.svg",
-    "email": "suporte@caracore.com.br",
-    "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Campo Largo",
-    "addressRegion": "PR",
-    "addressCountry": "BR"
+      "@type": "Organization",
+      "@id": "https://caracol.caracore.com.br/#organizacao",
+      "name": "Caracol Lab Escola e Aprendizado",
+      "url": "https://caracol.caracore.com.br/",
+      "logo": "https://circuito.caracore.com.br/assets/img/caracol.svg",
+      "parentOrganization": {
+        "@id": "https://caracore.com.br/#organizacao"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://caracore.com.br/#organizacao",
+      "name": "Cara Core Informática",
+      "url": "https://caracore.com.br/",
+      "logo": "https://circuito.caracore.com.br/assets/img/caracol.svg",
+      "description": "Empresa de suporte do produto: canal por WhatsApp, Telegram e e-mail. O produto pertence ao Caracol Lab Escola e Aprendizado.",
+      "email": "suporte@caracore.com.br",
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "telephone": "+5541999097797",
+          "availableLanguage": [
+            "pt-BR"
+          ]
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "suporte@caracore.com.br",
+          "availableLanguage": [
+            "pt-BR"
+          ]
+        }
+      ],
+      "sameAs": [
+        "https://t.me/chmulato"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Campo Largo",
+        "addressRegion": "PR",
+        "addressCountry": "BR"
+      }
     }
-    }
-    ]
-    }
-    </script>
-        <link rel="manifest" href="manifest.webmanifest">
-    <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"Organization","name":"Caracol Lab Escola e Aprendizado","alternateName":"Caracol Lab","url":"https://circuito.caracore.com.br/","logo":"https://circuito.caracore.com.br/assets/img/caracol.svg","brand":{"@type":"Brand","name":"Caracol Lab Escola e Aprendizado"},"parentOrganization":{"@type":"Organization","name":"Cara Core Informática","identifier":"CNPJ 23.969.028/0001-37","address":{"@type":"PostalAddress","addressLocality":"Campo Largo","addressRegion":"PR","addressCountry":"BR"}},"publisher":{"@type":"Organization","name":"Cara Core Informática"}}
+  ]
+}
     </script>
 </head>
 <body>
-<nav class="cc-i-topbar" aria-label="Navegação institucional">
-<a class="cc-i-backlink cc-i-brand" href="https://caracol.caracore.com.br/"><img class="cc-i-brand-logo" src="../assets/img/caracol.svg" alt="" aria-hidden="true" width="28" height="19">Caracol Lab Escola e Aprendizado</a>
-<span class="cc-i-topbar-sep" aria-hidden="true">·</span>
-<a class="cc-i-backlink" href="https://caracore.com.br/">Cara Core Informática</a>
-<span class="cc-i-topbar-sep" aria-hidden="true">·</span>
-<a class="cc-i-backlink" href="https://caracore.com.br/portfolio.html" rel="noopener">Portfólio</a>
-<span class="cc-i-topbar-sep" aria-hidden="true">·</span>
-<a class="cc-i-backlink" href="https://download.caracore.com.br/download.html#circuito" rel="noopener">Central de Downloads</a>
-</nav>
 
 <nav class="navbar navbar-expand-lg navbar-dark">
     <div class="container">
-        <a class="navbar-brand" href="index.html"><img class="cc-caracol-logo" src="assets/img/caracol.svg" alt="" width="26" height="26" aria-hidden="true">🏁 Circuito Ferradura<span class="tag-versao">v2.0.24</span></a>
+        <a class="navbar-brand" href="index.html"><img class="cc-caracol-logo" src="../assets/img/caracol.svg" alt="" width="26" height="26" aria-hidden="true">🏁 Circuito Ferradura<span class="tag-versao">v2.0.24</span></a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -90,7 +114,7 @@
             <ul class="navbar-nav ms-auto">
                 <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
                 <li class="nav-item dropdown">
-                    <button type="button" class="nav-link dropdown-toggle" id="navFases" data-bs-toggle="dropdown">Fases</button>
+                    <a class="nav-link dropdown-toggle" href="#" id="navFases" role="button" data-bs-toggle="dropdown">Fases</a>
                     <ul class="dropdown-menu" aria-labelledby="navFases">
                         <li><a class="dropdown-item" href="fase_01.html">Fase 1 — O Terreno Vazio</a></li>
                         <li><a class="dropdown-item" href="fase_02.html">Fase 2 — A Curva da Paineira</a></li>
@@ -101,7 +125,7 @@
                     </ul>
                 </li>
                 <li class="nav-item"><a class="nav-link active" href="mundo_do_conhecimento.html">Pista</a></li>
-                <li class="nav-item"><a class="nav-link" href="conclusao.html">Registro de conclusão</a></li>
+                <li class="nav-item"><a class="nav-link" href="conclusao.html">Certificado</a></li>
             </ul>
         </div>
     </div>
@@ -167,7 +191,7 @@
 
                 <!-- Questão 5 -->
                 <div class="quiz-question mb-4" data-answer="b">
-                    <p class="fw-bold">5. Qual função da biblioteca mcpi (Minecraft Pi) move o jogador para uma posição específica?</p>
+                    <p class="fw-bold">5. Qual função do Minecraft Education Edition move o jogador para uma posição específica?</p>
                     <div class="form-check"><input class="form-check-input" type="radio" name="q5" id="q5a" value="a"><label class="form-check-label" for="q5a"><code>mc.player.getPos()</code></label></div>
                     <div class="form-check"><input class="form-check-input" type="radio" name="q5" id="q5b" value="b"><label class="form-check-label" for="q5b"><code>mc.player.setPos(x, y, z)</code></label></div>
                     <div class="form-check"><input class="form-check-input" type="radio" name="q5" id="q5c" value="c"><label class="form-check-label" for="q5c"><code>mc.world.teleport(x, y, z)</code></label></div>
@@ -229,7 +253,7 @@
             <div id="quiz-resultado" class="alert d-none mt-4" role="alert"></div>
 
             <div class="text-center mt-4">
-                <a href="conclusao.html" class="btn btn-outline-secondary">🏆 Ir para o registro de conclusão</a>
+                <a href="conclusao.html" class="btn btn-outline-secondary">🏆 Ir para o certificado</a>
                 <a href="index.html" class="btn btn-outline-secondary ms-2">← Início</a>
             </div>
 
@@ -245,11 +269,10 @@
             <div class="col-md-6 text-end"><p><a href="index.html">← Voltar ao início</a></p></div>
         </div>
     </div>
-<p class="mb-0"><a href="privacidade.html">Política de Privacidade</a> · <button type="button" class="btn btn-link p-0 align-baseline" id="lgpd-preferencias">Preferências de privacidade</button></p>
 <div class="container">
-<aside class="cc-anuncio" data-cc-anuncio-pub="" aria-label="Espaço de anúncio">
+<aside class="cc-anuncio" data-cc-anuncio-pub="pub-1497735070111109" aria-label="Espaço de anúncio">
 <p class="cc-anuncio-rotulo">Espaço de anúncio</p>
-<p class="cc-anuncio-corpo">Este cartão é um espaço estático da casa, sem iframe e sem carregamento externo — nada de quadro quebrado no modo avião. O curso e o download continuam na <a href="https://download.caracore.com.br/download.html#circuito">Central de Downloads do Circuito Ferradura</a>.</p>
+<p class="cc-anuncio-corpo">Este cartão é o espaço reservado à monetização do circuito e leva o identificador do editor AdSense como dado (<code>data-cc-anuncio-pub</code>). A página pública só executa script do próprio site, portanto nenhum anúncio de terceiro é carregado aqui: o cartão permanece institucional, online e offline, sem iframe e sem quadro quebrado no modo avião. O caminho institucional continua valendo nos dois estados: <a href="https://download.caracore.com.br/download.html#circuito">Central de Downloads do Circuito Ferradura</a>.</p>
 </aside>
 </div>
 </footer>
@@ -266,15 +289,8 @@
     </div>
 </div>
 
-<script src="assets/js/bootstrap.bundle.min.js"></script>
-<script src="assets/js/scripts.js"></script>
-<div class="cc-i-foot">
-<p class="cc-i-foot-legal">Caracol Lab Escola e Aprendizado · marca educacional de Cara Core Informática · CNPJ 23.969.028/0001-37 · Campo Largo/PR</p>
-<p class="cc-i-foot-links"><a class="cc-i-backlink" href="../licenca-uso.html">Licença e uso</a><span class="cc-i-topbar-sep" aria-hidden="true">·</span><a class="cc-i-backlink" href="mailto:suporte@caracore.com.br">suporte@caracore.com.br</a></p>
-<p class="cc-i-foot-note">Circuito Ferradura: produto educacional em evolução. Uso pessoal gratuito; uso institucional mediante conversa e licença.</p>
-</div>
-    <script src="assets/js/pwa.js"></script>
+<script src="../assets/js/bootstrap.bundle.min.js"></script>
+<script src="../assets/js/scripts.js"></script>
+<script src="../assets/js/pwa.js"></script>
 </body>
 </html>
-
-

@@ -14,7 +14,7 @@
     --amarelo-palotina:#f4c430;
     --cinza-console:   #1e1e1e;
     --cinza-claro:     #f0faf2;
-    --bg-grad:         linear-gradient(135deg, #0c3d1e 0%, #146b32 100%);
+    --bg-grad:         linear-gradient(135deg, #1a7a3c 0%, #2da858 60%, #f4c430 100%);
 
     --font-main: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
     --font-mono: ui-monospace, "Cascadia Code", "Consolas", "Courier New", monospace;
@@ -55,7 +55,7 @@ body {
 }
 
 .nav-link { color: rgba(255,255,255,.9) !important; font-weight: 600; }
-.nav-link:hover, .nav-link.active { color: #ffffff !important; text-decoration: underline; }
+.nav-link:hover, .nav-link.active { color: var(--amarelo-palotina) !important; }
 .dropdown-menu { border: none; box-shadow: 0 4px 20px rgba(0,0,0,.15); border-radius: .75rem; }
 .dropdown-item:hover { background-color: var(--cinza-claro); color: var(--verde-pista); }
 .dropdown-item.active { background-color: var(--verde-pista); }
@@ -113,12 +113,12 @@ h2 {
 
 h3 {
     font-size: 1.6rem;
-    color: #7f241c;
+    color: var(--terra-vermelha);
     margin-top: 1.5rem;
 }
 
 p { margin-bottom: 1.2rem; text-align: justify; }
-.lead { font-size: 1.3rem; font-weight: 400; color: #243140; }
+.lead { font-size: 1.3rem; font-weight: 400; color: #555; }
 
 /* ── Cards ───────────────────────────────────────── */
 .card {
@@ -240,19 +240,17 @@ p { margin-bottom: 1.2rem; text-align: justify; }
 
 .node-number { font-size: 1.1rem; font-weight: 900; }
 
-.node-content h3,
 .node-content h5 {
     font-size: 1rem;
     font-weight: 700;
     margin: 0 0 .2rem;
-    color: #0e5a28;
+    color: var(--verde-pista);
 }
-.circuit-node:hover .node-content h3,
-.circuit-node:hover .node-content h5 { color: #7f241c; }
+.circuit-node:hover .node-content h5 { color: var(--terra-vermelha); }
 
 .node-description {
     font-size: .85rem;
-    color: #334155;
+    color: #666;
     margin: .3rem 0 0;
     line-height: 1.4;
 }
@@ -304,6 +302,7 @@ code {
     padding: 3.25rem 1.5rem 1.5rem;
     box-shadow: 0 14px 34px rgba(17,24,39,.28);
     overflow-x: auto;
+    overscroll-behavior-x: contain;
     margin: 1.75rem 0;
 }
 .console-block::before {
@@ -353,7 +352,7 @@ code {
 .console-block .borda  { color: #facc15; }
 .console-block .enter  { color: #93c5fd; font-style: italic; }
 .console-block .result { color: #fdba74; }
-.console-block .comment{ color: #e2e8f0; font-style: italic; }
+.console-block .comment{ color: #94a3b8; font-style: italic; }
 .console-block .string { color: #fde68a; }
 .console-block code {
     display: block;
@@ -375,7 +374,6 @@ code {
     padding: 1.5rem;
     margin-bottom: 1.5rem;
 }
-.alert-ferradura h3,
 .alert-ferradura h4 { color: var(--verde-pista); margin-bottom: .75rem; }
 
 .alert-palotina {
@@ -385,8 +383,7 @@ code {
     padding: 1.5rem;
     margin-bottom: 1.5rem;
 }
-.alert-palotina h3,
-.alert-palotina h4 { color: #5c4700; margin-bottom: .75rem; }
+.alert-palotina h4 { color: #8a6d00; margin-bottom: .75rem; }
 
 .alert-terra {
     background: linear-gradient(135deg, #fce4ec, #fff3e0);
@@ -395,8 +392,7 @@ code {
     padding: 1.5rem;
     margin-bottom: 1.5rem;
 }
-.alert-terra h3,
-.alert-terra h4 { color: #7f241c; margin-bottom: .75rem; }
+.alert-terra h4 { color: var(--terra-vermelha); margin-bottom: .75rem; }
 
 /* ── Checklist items ─────────────────────────────── */
 .checklist-item {
@@ -418,7 +414,7 @@ code {
     flex-shrink: 0;
 }
 .checklist-item label { cursor: pointer; margin: 0; }
-.checklist-item input:checked + label { text-decoration: line-through; color: #3d4b5c; }
+.checklist-item input:checked + label { text-decoration: line-through; color: #888; }
 
 /* ── Progresso ───────────────────────────────────── */
 #progress-indicator {
@@ -547,7 +543,7 @@ code {
     position: fixed;
     bottom: 0; left: 0; right: 0;
     background: var(--cinza-console);
-    color: #f3f4f6;
+    color: #ccc;
     padding: 1rem 0;
     z-index: 9999;
     border-top: 3px solid var(--verde-pista);
@@ -568,13 +564,13 @@ code {
 /* ── Footer ──────────────────────────────────────── */
 footer {
     background-color: var(--cinza-console);
-    color: #f3f4f6;
+    color: #aaa;
     padding: 2rem 0;
     margin-top: 3rem;
     font-size: .95rem;
 }
-footer a { color: #d8ffe4; text-decoration: underline; }
-footer a:hover { color: #ffffff; }
+footer a { color: var(--verde-claro); }
+footer a:hover { color: var(--amarelo-palotina); }
 
 /* ── Navegação entre fases ───────────────────────── */
 .nav-fases {
@@ -668,7 +664,6 @@ img { max-width: 100%; height: auto; }
         width: 2.9rem;
         height: 2.9rem;
     }
-    .node-content h3,
     .node-content h5 {
         margin-bottom: .35rem;
         font-size: .95rem;
@@ -722,6 +717,88 @@ img { max-width: 100%; height: auto; }
     }
     footer .text-end {
         text-align: center !important;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Telas estreitas (360-412px): nada forca a pagina a rolar para o lado.
+       O que tem largura propria rola dentro de si (.console-block). */
+    html,
+    body {
+        max-width: 100%;
+    }
+
+    .container,
+    .container-fluid,
+    .content-section,
+    .card,
+    .alert-palotina,
+    .alert-terra,
+    .alert-ferradura,
+    .checklist-item,
+    .flashcard {
+        max-width: 100%;
+    }
+
+    /* Grades e colunas empilham; o offset do Bootstrap viraria largura a mais
+       e cortaria a caixa */
+    .row > [class*="col-"] {
+        flex: 0 0 100%;
+        max-width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    /* Palavra longa quebra em vez de esticar a caixa */
+    p,
+    li,
+    small,
+    .lead,
+    .text-muted,
+    .node-description,
+    .hero-subtitle {
+        overflow-wrap: anywhere;
+    }
+
+    /* Alvos de toque de 44px a 48px por largura, e nao so por pointer:coarse */
+    .btn,
+    .nav-link,
+    .dropdown-item,
+    .form-control,
+    .navbar-toggler {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+    }
+
+    .btn-lg {
+        min-height: 48px;
+    }
+
+    .navbar-toggler {
+        min-width: 44px;
+    }
+
+    .form-check-input {
+        width: 1.35em;
+        height: 1.35em;
+    }
+
+    /* Dica discreta de rolagem horizontal no celular: o escurecimento da
+       borda direita fica preso a ela (attachment scroll) enquanto o codigo
+       rola por dentro do bloco. Fundo nao ocupa largura nem mexe no padding,
+       entao a pagina continua sem rolagem horizontal. Os 19 blocos de codigo
+       do curso tem ao menos uma linha acima do que cabe em 360px, logo a
+       dica nunca mente. Acima de 768px a regra nao existe e o desktop segue
+       igual. */
+    .console-block {
+        background-image:
+            linear-gradient(to left, rgba(2, 6, 23, .78), rgba(2, 6, 23, 0)),
+            linear-gradient(180deg, rgba(255, 255, 255, .035), rgba(255, 255, 255, 0) 3rem);
+        background-position: right top, left top;
+        background-size: 1.5rem 100%, 100% 100%;
+        background-repeat: no-repeat, no-repeat;
+        background-color: #111827;
     }
 }
 
@@ -795,37 +872,554 @@ img { max-width: 100%; height: auto; }
     }
 }
 
-/* Contraste e links no texto (D-27) */
-.text-muted { color: #3d4b5c !important; }
-.badge.bg-secondary { background-color: #3d4754 !important; color: #ffffff !important; }
-.hero-overlay {
-    background: rgba(8, 24, 14, 0.45);
+/* ── PWA local-first (Android + iPhone) ──────────────
+   Areas seguras do recorte, modo standalone e alvo de toque.
+   Nenhuma regra acima muda; tudo aqui e aditivo. */
+:root {
+    --safe-top:    env(safe-area-inset-top, 0px);
+    --safe-right:  env(safe-area-inset-right, 0px);
+    --safe-bottom: env(safe-area-inset-bottom, 0px);
+    --safe-left:   env(safe-area-inset-left, 0px);
 }
-.hero-overlay .col-lg-8 {
-    background: #0b2416;
-    border-radius: 1rem;
-    padding: 1.5rem 1.25rem;
+
+html {
+    -webkit-text-size-adjust: 100%;
 }
-.hero-title,
-.hero-subtitle,
-.hero-overlay .text-white {
-    color: #ffffff !important;
+
+body {
+    overflow-x: hidden;
+    padding-left:  var(--safe-left);
+    padding-right: var(--safe-right);
 }
-p a,
-li a,
-.alert a,
-.content-section a,
-small a,
-.lead a {
+
+.lgpd-banner {
+    padding-bottom: calc(1rem + var(--safe-bottom));
+}
+
+.lgpd-banner .container,
+footer .container,
+nav .container {
+    padding-left:  max(.75rem, var(--safe-left));
+    padding-right: max(.75rem, var(--safe-right));
+}
+
+a, button, .btn, .navbar-toggler, input, label, select {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+}
+
+@media (pointer: coarse) {
+    .btn, .nav-link, .dropdown-item {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+    }
+    .form-check-input {
+        width: 1.35em;
+        height: 1.35em;
+    }
+}
+
+@media (display-mode: standalone) {
+    .navbar {
+        padding-top: calc(.5rem + var(--safe-top));
+    }
+    footer {
+        padding-bottom: calc(2rem + var(--safe-bottom));
+    }
+}
+
+/* ── Camada PWA: indicador de rede e cartao de instalacao ────── */
+.pwa-aviso {
+    position: fixed;
+    right: max(.75rem, var(--safe-right));
+    bottom: max(.75rem, var(--safe-bottom));
+    z-index: 10000;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: .5rem;
+    pointer-events: none;
+}
+
+body:has(#lgpd-banner:not(.d-none)) .pwa-aviso {
+    bottom: calc(var(--safe-bottom) + 6.5rem);
+}
+
+.pwa-status,
+.pwa-instalar {
+    pointer-events: auto;
+    font-size: .8rem;
+    line-height: 1.3;
+}
+
+.pwa-status {
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
+    padding: .3rem .65rem;
+    border-radius: 999px;
+    background: rgba(30, 30, 30, .85);
+    color: #f8f9fa;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .25);
+    white-space: nowrap;
+}
+
+.pwa-status::before {
+    content: "";
+    width: .5rem;
+    height: .5rem;
+    border-radius: 50%;
+    background: #4ade80;
+    flex: 0 0 auto;
+}
+
+.pwa-status--offline::before {
+    background: var(--amarelo-palotina);
+}
+
+.pwa-instalar {
+    max-width: 17rem;
+    padding: .75rem .85rem;
+    border-radius: .75rem;
+    background: #fff;
+    color: #1a1a1a;
+    border: 1px solid var(--verde-claro);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, .18);
+}
+
+.pwa-instalar-titulo {
+    margin: 0 0 .25rem;
+    font-weight: 700;
+    font-size: .9rem;
+}
+
+.pwa-instalar-texto {
+    margin: 0 0 .55rem;
+    font-size: .8rem;
+    color: #444;
+}
+
+.pwa-acoes {
+    display: flex;
+    align-items: center;
+    gap: .4rem;
+}
+
+.pwa-botao {
+    padding: .35rem .7rem;
+    border: 0;
+    border-radius: .5rem;
+    background: var(--verde-pista);
+    color: #fff;
+    font-weight: 700;
+    font-size: .8rem;
+    cursor: pointer;
+}
+
+.pwa-fechar {
+    background: transparent;
+    color: #666;
+    padding: .2rem .45rem;
+}
+
+@media (max-width: 768px) {
+    /* Alvos de toque de 44px: os dois botoes do cartao de instalacao eram
+       menores que o minimo tocavel no celular */
+    .pwa-botao,
+    .pwa-fechar {
+        min-width: 44px;
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .pwa-botao {
+        padding: .55rem .9rem;
+        font-size: .875rem;
+    }
+
+    .pwa-fechar {
+        padding: .55rem .7rem;
+        border: 1px solid rgba(0, 0, 0, .15);
+    }
+
+    /* Cartao usa a largura do celular sem passar de 20rem */
+    .pwa-instalar {
+        max-width: min(20rem, calc(100vw - 1.5rem));
+        padding: .8rem .85rem;
+    }
+
+    .pwa-instalar-titulo {
+        font-size: .95rem;
+    }
+
+    .pwa-instalar-texto {
+        font-size: .875rem;
+    }
+
+    .pwa-acoes {
+        gap: .5rem;
+    }
+}
+
+@media print {
+    .pwa-aviso {
+        display: none;
+    }
+}
+
+/* Caracol Lab: marca de contorno no cabecalho do curso */
+.cc-caracol-logo {
+    width: 1.5em;
+    height: 1.5em;
+    vertical-align: -0.28em;
+    margin-right: 0.3em;
+}
+
+/* Caracol Lab: cartao estatico do rodape, sobrevive sem rede */
+.cc-anuncio {
+    margin: 1.25rem 0 0;
+    padding: 0.75rem 1rem;
+    border: 1px dashed rgba(255, 255, 255, 0.35);
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+    opacity: 0.85;
+}
+.cc-anuncio-rotulo {
+    margin: 0 0 0.25rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.7rem;
+    opacity: 0.7;
+}
+.cc-anuncio-corpo {
+    margin: 0;
+}
+
+/* ── Sprint 1: mapa em espiral de Fibonacci ─────────── */
+
+.espiral-conteudo {
+    max-width: 34rem;
+    margin: 0 auto 1rem;
+}
+
+.espiral-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.espiral-traco {
+    fill: none;
+    stroke: rgba(45, 168, 88, .45);
+    stroke-width: 2;
+    stroke-dasharray: 6 5;
+}
+
+.espiral-no {
+    cursor: pointer;
+}
+
+.espiral-no circle {
+    stroke-width: 2;
+}
+
+.espiral-no:hover circle,
+.espiral-no:focus-visible circle {
+    stroke-width: 3.5;
+}
+
+.espiral-no--feito circle {
+    fill: var(--verde-claro);
+    stroke: var(--verde-pista);
+}
+
+.espiral-no--pendente circle {
+    fill: rgba(30, 30, 30, .07);
+    stroke: #9ca3af;
+}
+
+.espiral-no--sem-registro circle {
+    fill: transparent;
+    stroke: #cbd5e1;
+    stroke-dasharray: 3 3;
+}
+
+.espiral-resumo {
+    font-weight: 600;
+    margin: 0 0 .75rem;
+}
+
+.espiral-resumo--ok {
+    color: var(--verde-pista);
+}
+
+.espiral-resumo--fechado {
+    color: #6b7280;
+}
+
+.espiral-legenda-titulo {
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    font-size: .75rem;
+    color: #6b7280;
+    margin: 1rem 0 .4rem;
+}
+
+.espiral-niveis,
+.espiral-fases {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem;
+    padding: 0;
+    margin: 0;
+}
+
+.espiral-niveis li,
+.espiral-fases li {
+    border: 1px solid rgba(45, 168, 88, .35);
+    border-radius: 999px;
+    background: rgba(45, 168, 88, .06);
+    font-size: .82rem;
+    line-height: 1.3;
+    padding: .3rem .75rem;
+}
+
+.espiral-niveis li span,
+.espiral-fases li span {
+    color: #6b7280;
+}
+
+.espiral-fases a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.espiral-fases a:hover,
+.espiral-fases a:focus-visible {
     text-decoration: underline;
-    text-underline-offset: .12em;
 }
-.btn-outline-secondary {
-    color: #243140;
-    border-color: #243140;
+
+/* ── Sprint 1: editor das provas do ábaco ───────────── */
+
+/* Os blocos do material continuam com white-space: pre !important (regras de
+   .console-block e .console-block code). Editor e painel de saída são outras
+   coisas: o editor quebra linha e a saída usa pre-wrap, porque os dois não
+   podem estourar a página na horizontal a 360 px. */
+
+.prova-editor {
+    margin: -.5rem 0 2rem;
+    padding: 1rem;
+    background: #f7fdf9;
+    border: 1px solid rgba(45, 168, 88, .35);
+    border-top: 0;
+    border-radius: 0 0 .9rem .9rem;
 }
-.btn-outline-secondary:hover {
+
+.prova-editor-cabecalho {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: .5rem;
+    margin-bottom: .6rem;
+}
+
+.prova-editor-legenda {
+    font-size: .82rem;
+    color: #6b7280;
+}
+
+.prova-textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 9rem;
+    padding: .75rem;
+    font-family: var(--font-mono);
+    font-size: .9rem;
+    line-height: 1.6;
+    tab-size: 4;
+    color: #111827;
+    background: #ffffff;
+    border: 1px solid rgba(45, 168, 88, .45);
+    border-radius: .6rem;
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+    resize: vertical;
+}
+
+.prova-textarea:focus {
+    outline: 2px solid var(--verde-claro);
+    outline-offset: 1px;
+}
+
+.prova-simbolos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .35rem;
+    margin: .6rem 0;
+}
+
+.prova-simbolo {
+    min-width: 2.4rem;
+    min-height: 2.4rem;
+    padding: .25rem .5rem;
+    font-family: var(--font-mono);
+    font-size: 1rem;
+    line-height: 1;
+    color: #111827;
+    background: #ffffff;
+    border: 1px solid rgba(45, 168, 88, .45);
+    border-radius: .5rem;
+    touch-action: manipulation;
+    -webkit-text-size-adjust: 100%;
+}
+
+.prova-simbolo:active {
+    background: rgba(45, 168, 88, .18);
+}
+
+.prova-acoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin-top: .6rem;
+}
+
+.prova-botao {
+    padding: .5rem .9rem;
+    font-size: .9rem;
+    border: 1px solid transparent;
+    border-radius: .5rem;
+    touch-action: manipulation;
+}
+
+.prova-botao--executar {
     color: #ffffff;
-    background-color: #243140;
-    border-color: #243140;
+    background: var(--verde-pista);
+}
+
+.prova-botao--executar:hover {
+    color: #ffffff;
+    background: var(--verde-claro);
+}
+
+.prova-botao--secundario {
+    color: #111827;
+    background: #ffffff;
+    border-color: rgba(0, 0, 0, .15);
+}
+
+.prova-saida {
+    margin-top: .9rem;
+    padding-top: .75rem;
+    border-top: 1px dashed rgba(45, 168, 88, .4);
+}
+
+.prova-saida-titulo {
+    margin: 0 0 .35rem;
+    font-size: .8rem;
+    color: #6b7280;
+}
+
+.prova-saida-veredito {
+    margin: 0 0 .5rem;
+    font-weight: 700;
+}
+
+.prova-saida--ok {
+    color: var(--verde-pista);
+}
+
+.prova-saida--erro {
+    color: #b42318;
+}
+
+.prova-saida-checagens {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 .5rem;
+    font-size: .88rem;
+}
+
+.prova-saida-checagens li {
+    margin-bottom: .2rem;
+}
+
+.prova-checagem--ok {
+    color: #1f7a3d;
+}
+
+.prova-checagem--erro {
+    color: #b42318;
+}
+
+.prova-saida-conformidade {
+    margin: 0 0 .6rem;
+    font-size: .85rem;
+    color: #374151;
+}
+
+.prova-saida-rotulo {
+    margin: 0 0 .3rem;
+    font-size: .8rem;
+    color: #6b7280;
+}
+
+.prova-saida-esperada {
+    margin: 0;
+    padding: .75rem;
+    font-family: var(--font-mono);
+    font-size: .85rem;
+    line-height: 1.6;
+    color: #fdba74;
+    background: var(--cinza-console);
+    border-radius: .6rem;
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+    overflow-x: auto;
+}
+
+@media (max-width: 575.98px) {
+    .espiral-conteudo {
+        max-width: 100%;
+    }
+
+    .prova-editor {
+        padding: .75rem;
+    }
+
+    .prova-acoes .prova-botao {
+        flex: 1 1 100%;
+    }
+}
+
+@media (pointer: coarse) {
+    /* Mesma régua de 44 px do cartão de instalação: os símbolos da barra
+       rápida precisam de alvo tocável no celular */
+    .prova-simbolo {
+        min-width: 44px;
+        min-height: 44px;
+    }
+
+    .prova-botao {
+        min-height: 44px;
+    }
+
+    .espiral-fases li {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+    }
+}
+
+@media print {
+    .espiral-conteudo,
+    .espiral-legenda,
+    .prova-editor {
+        display: none;
+    }
 }

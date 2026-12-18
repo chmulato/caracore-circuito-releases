@@ -6,19 +6,27 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <link rel="icon" href="../assets/images/favicon.ico" type="image/x-icon">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#1a7a3c">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Ferradura">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" type="image/png" sizes="192x192" href="../assets/icons/icon-192.png">
+    <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
     <title>Fase 6: O Lucro na Calçada — Circuito Ferradura</title>
-    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="../assets/css/caracore-core-typography.css">
-  <link rel="stylesheet" href="../assets/css/caracore-institutional-components.css">
+    <link href="../assets/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="icon" href="../assets/images/favicon.ico" type="image/x-icon">
   <link rel="stylesheet" href="../assets/css/caracore-institutional-theme.css">
   <link rel="stylesheet" href="../assets/css/natal-2026.css">
+  <link rel="stylesheet" href="/assets/css/caracore-core-typography.css">
+  <link rel="stylesheet" href="/assets/css/caracore-institutional-components.css">
+    <link rel="canonical" href="https://circuito.caracore.com.br/curso/fase_06.html">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'">
     <meta name="description" content="Fase 6 do Circuito Ferradura: divisão do lucro em partes iguais, Git e publicação de um site estático.">
-    <link rel="canonical" href="https://circuito.caracore.com.br/curso/fase_06.html">
-        <meta property="og:site_name" content="Circuito Ferradura — Caracol Lab Escola e Aprendizado">
+    <meta property="og:site_name" content="Circuito Ferradura — Caracol Lab Escola e Aprendizado">
     <meta property="og:locale" content="pt_BR">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Fase 6: O Lucro na Calçada — Circuito Ferradura">
@@ -27,62 +35,80 @@
     <meta property="og:image" content="https://circuito.caracore.com.br/curso/assets/img/imagem_inicial.webp">
     <meta property="og:image:alt" content="Caracol Lab Escola e Aprendizado — Circuito Ferradura">
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-    "@context": "https://schema.org",
-    "@graph": [
-    {
-    "@type": "Course",
-    "name": "Fase 6: O Lucro na Calçada — Circuito Ferradura",
-    "description": "Fase 6 do Circuito Ferradura: divisão do lucro em partes iguais, Git e publicação de um site estático.",
-    "url": "https://circuito.caracore.com.br/curso/fase_06.html",
-    "inLanguage": "pt-BR",
-    "isAccessibleForFree": true,
-    "teaches": [
-    "Ábaco romano",
-    "Lógica",
-    "Python"
-    ],
-    "provider": {
-    "@id": "https://caracore.com.br/#organizacao"
-    }
+      "@type": "Course",
+      "name": "Fase 6: O Lucro na Calçada — Circuito Ferradura",
+      "description": "Fase 6 do Circuito Ferradura: divisão do lucro em partes iguais, Git e publicação de um site estático.",
+      "url": "https://circuito.caracore.com.br/curso/fase_06.html",
+      "inLanguage": "pt-BR",
+      "isAccessibleForFree": true,
+      "teaches": [
+        "Ábaco romano",
+        "Lógica",
+        "Python"
+      ],
+      "provider": {
+        "@id": "https://caracol.caracore.com.br/#organizacao"
+      }
     },
     {
-    "@type": "Organization",
-    "@id": "https://caracore.com.br/#organizacao",
-    "name": "Cara Core Informática",
-    "alternateName": "Caracol Lab Escola e Aprendizado",
-    "url": "https://caracore.com.br/",
-    "logo": "https://circuito.caracore.com.br/assets/img/caracol.svg",
-    "email": "suporte@caracore.com.br",
-    "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Campo Largo",
-    "addressRegion": "PR",
-    "addressCountry": "BR"
+      "@type": "Organization",
+      "@id": "https://caracol.caracore.com.br/#organizacao",
+      "name": "Caracol Lab Escola e Aprendizado",
+      "url": "https://caracol.caracore.com.br/",
+      "logo": "https://circuito.caracore.com.br/assets/img/caracol.svg",
+      "parentOrganization": {
+        "@id": "https://caracore.com.br/#organizacao"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://caracore.com.br/#organizacao",
+      "name": "Cara Core Informática",
+      "url": "https://caracore.com.br/",
+      "logo": "https://circuito.caracore.com.br/assets/img/caracol.svg",
+      "description": "Empresa de suporte do produto: canal por WhatsApp, Telegram e e-mail. O produto pertence ao Caracol Lab Escola e Aprendizado.",
+      "email": "suporte@caracore.com.br",
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "telephone": "+5541999097797",
+          "availableLanguage": [
+            "pt-BR"
+          ]
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "suporte@caracore.com.br",
+          "availableLanguage": [
+            "pt-BR"
+          ]
+        }
+      ],
+      "sameAs": [
+        "https://t.me/chmulato"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Campo Largo",
+        "addressRegion": "PR",
+        "addressCountry": "BR"
+      }
     }
-    }
-    ]
-    }
-    </script>
-        <link rel="manifest" href="manifest.webmanifest">
-    <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"Organization","name":"Caracol Lab Escola e Aprendizado","alternateName":"Caracol Lab","url":"https://circuito.caracore.com.br/","logo":"https://circuito.caracore.com.br/assets/img/caracol.svg","brand":{"@type":"Brand","name":"Caracol Lab Escola e Aprendizado"},"parentOrganization":{"@type":"Organization","name":"Cara Core Informática","identifier":"CNPJ 23.969.028/0001-37","address":{"@type":"PostalAddress","addressLocality":"Campo Largo","addressRegion":"PR","addressCountry":"BR"}},"publisher":{"@type":"Organization","name":"Cara Core Informática"}}
+  ]
+}
     </script>
 </head>
 <body>
-<nav class="cc-i-topbar" aria-label="Navegação institucional">
-<a class="cc-i-backlink cc-i-brand" href="https://caracol.caracore.com.br/"><img class="cc-i-brand-logo" src="../assets/img/caracol.svg" alt="" aria-hidden="true" width="28" height="19">Caracol Lab Escola e Aprendizado</a>
-<span class="cc-i-topbar-sep" aria-hidden="true">·</span>
-<a class="cc-i-backlink" href="https://caracore.com.br/">Cara Core Informática</a>
-<span class="cc-i-topbar-sep" aria-hidden="true">·</span>
-<a class="cc-i-backlink" href="https://caracore.com.br/portfolio.html" rel="noopener">Portfólio</a>
-<span class="cc-i-topbar-sep" aria-hidden="true">·</span>
-<a class="cc-i-backlink" href="https://download.caracore.com.br/download.html#circuito" rel="noopener">Central de Downloads</a>
-</nav>
 
 <nav class="navbar navbar-expand-lg navbar-dark">
     <div class="container">
-        <a class="navbar-brand" href="index.html"><img class="cc-caracol-logo" src="assets/img/caracol.svg" alt="" width="26" height="26" aria-hidden="true">🏁 Circuito Ferradura<span class="tag-versao">v2.0.24</span></a>
+        <a class="navbar-brand" href="index.html"><img class="cc-caracol-logo" src="../assets/img/caracol.svg" alt="" width="26" height="26" aria-hidden="true">🏁 Circuito Ferradura<span class="tag-versao">v2.0.24</span></a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -90,7 +116,7 @@
             <ul class="navbar-nav ms-auto">
                 <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
                 <li class="nav-item dropdown">
-                    <button type="button" class="nav-link dropdown-toggle active" id="navFases" data-bs-toggle="dropdown">Fases</button>
+                    <a class="nav-link dropdown-toggle active" href="#" id="navFases" role="button" data-bs-toggle="dropdown">Fases</a>
                     <ul class="dropdown-menu" aria-labelledby="navFases">
                         <li><a class="dropdown-item" href="fase_01.html">Fase 1 — O Terreno Vazio</a></li>
                         <li><a class="dropdown-item" href="fase_02.html">Fase 2 — A Curva da Paineira</a></li>
@@ -101,7 +127,7 @@
                     </ul>
                 </li>
                 <li class="nav-item"><a class="nav-link" href="mundo_do_conhecimento.html">Pista</a></li>
-                <li class="nav-item"><a class="nav-link" href="conclusao.html">Registro de conclusão</a></li>
+                <li class="nav-item"><a class="nav-link" href="conclusao.html">Certificado</a></li>
             </ul>
         </div>
     </div>
@@ -122,13 +148,13 @@
             <span class="cc-natal-selo">Natal 2026</span>
             <p class="lead text-center">
                 No final da tarde, os seis amigos sentavam na calçada e dividiam o lucro — tudo
-                o que tinham construído juntos. Aqui você organiza o que aprendeu:
-                resumo da jornada, exemplos criados e próximos passos de estudo.
+                o que tinham conquistado juntos. Aqui você aprende a apresentar o que construiu:
+                portfólio, GitHub e o certificado que comprova sua jornada.
             </p>
 
             <img src="assets/img/imagem_modulo_06.webp"
                  alt="Fase 6 — O Lucro na Calçada · Portfólio e GitHub"
-                 class="img-fase" width="1536" height="1024" loading="lazy">
+                 class="img-fase">
 
             <div id="progress-indicator" class="alert">Progresso: 0/8 (0%)</div>
 
@@ -136,22 +162,22 @@
                 <h2>Objetivos da Fase</h2>
                 <div class="row mt-4">
                     <div class="col-md-6">
-                        <h3>O que você vai aprender:</h3>
+                        <h4>O que você vai aprender:</h4>
                         <ul>
-                            <li>Estrutura de um <code>README.md</code> simples e claro</li>
+                            <li>Estrutura de um <code>README.md</code> profissional</li>
                             <li>Commits semânticos: <code>feat</code>, <code>fix</code>, <code>docs</code>, <code>refactor</code></li>
                             <li>GitHub Pages: publicar um site diretamente do repositório</li>
                             <li>Boas práticas de código: nomes, docstrings, type hints</li>
                             <li>Função <code>distribuir_lucro()</code>: divisão justa entre contribuidores</li>
-                            <li>Como organizar exemplos para mostrar o que foi praticado</li>
+                            <li>Como montar um portfólio técnico que impressiona recrutadores</li>
                         </ul>
                     </div>
                     <div class="col-md-6">
-                        <h3>O que você vai entregar:</h3>
+                        <h4>O que você vai entregar:</h4>
                         <ul>
-                            <li>Repositório ou pasta organizada com os exercícios do circuito</li>
-                            <li><code>README.md</code> simples com descrição e instruções</li>
-                            <li>GitHub Pages publicando a raiz, a pasta /docs ou o site gerado por Actions</li>
+                            <li>Repositório público no GitHub com todos os projetos do circuito</li>
+                            <li><code>README.md</code> completo com badges e GIFs demonstrativos</li>
+                            <li>GitHub Pages funcionando com <code>pages_ferradura/</code></li>
                             <li>Distribuição do lucro entre os 6 contribuidores</li>
                         </ul>
                     </div>
@@ -162,13 +188,13 @@
                 <h2>6.1 — Dividindo o Lucro com Código</h2>
                 <p>
                     A metáfora final do Circuito: os 6 amigos na calçada, dividindo o que ganharam.
-                    No código, isso significa distribuir o valor em partes iguais.
+                    No código, isso significa distribuir crédito de forma proporcional às contribuições.
                 </p>
                 <pre class="console-block code-python"><code class="language-python"><span class="comment"># distribuir_lucro() — a calçada em código</span>
 <span class="prompt">def</span> distribuir_lucro(
     total: float,
     participantes: list[str] | None = None,
-) -&gt; dict[str, float]:
+) -> dict[str, float]:
     <span class="string">"""Distribui lucro igualmente entre os participantes.
 
     Args:
@@ -225,7 +251,7 @@ git commit -m "chore(deps): atualiza scikit-learn para 1.4.0"</code></pre>
             </div>
 
             <div class="content-section">
-                <h2>6.3 — README.md simples</h2>
+                <h2>6.3 — README.md Profissional</h2>
                 <p>
                     O README é a calçada do seu projeto — a primeira coisa que qualquer pessoa vê.
                     Ele deve contar o que é, como rodar e o que você aprendeu.
@@ -234,12 +260,12 @@ git commit -m "chore(deps): atualiza scikit-learn para 1.4.0"</code></pre>
 
 # 🏁 Circuito Ferradura
 
-!Version
-!Python
-!License
+![Version](https://img.shields.io/badge/version-2.0.24-verde)
+![Python](https://img.shields.io/badge/python-3.11+-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
 
-&gt; Trilha introdutória de lógica e Python inspirada nas corridas de bicicleta
-&gt; de Palotina-PR, 1993. Material em evolução da Cara Core Informática.
+> Curso intensivo de Python inspirado nas corridas de bicicleta
+> de Palotina-PR, 1993. 36 horas · 6 fases · 1 certificado.
 
 ## 🚀 Como rodar
 
@@ -252,14 +278,14 @@ python circuito_ferradura/demo.py
 
 ```
 ├── circuito_ferradura/   # Código-fonte do simulador
-├── docs/                 # GitHub Pages: raiz, /docs ou Actions
+├── pages_ferradura/      # Site de apresentação (GitHub Pages)
 └── testes/               # Suíte de testes pytest
 ```
 
-## Registro de conclusão
+## 🏆 Certificado
 
-Ao concluir as 6 fases, você pode gerar um registro local de conclusão:
-https://circuito.caracore.com.br/curso/conclusao.html</code></pre>
+Conclua as 6 fases e acesse o certificado em:
+https://&lt;seu-usuario&gt;.github.io/circuito-ferradura/páginas/conclusao.html</code></pre>
             </div>
 
             <!-- Checklist -->
@@ -269,25 +295,25 @@ https://circuito.caracore.com.br/curso/conclusao.html</code></pre>
                 <div class="checklist-item"><input type="checkbox" id="f6-2"><label for="f6-2">Todos os projetos das 6 fases estão no mesmo repositório Git</label></div>
                 <div class="checklist-item"><input type="checkbox" id="f6-3"><label for="f6-3">Usei commits semânticos para registrar as mudanças finais</label></div>
                 <div class="checklist-item"><input type="checkbox" id="f6-4"><label for="f6-4">Escrevi um <code>README.md</code> com badges, descrição e instruções de uso</label></div>
-                <div class="checklist-item"><input type="checkbox" id="f6-5"><label for="f6-5">Configurei o GitHub Pages na raiz, na pasta /docs ou por GitHub Actions</label></div>
+                <div class="checklist-item"><input type="checkbox" id="f6-5"><label for="f6-5">Configurei GitHub Pages para publicar <code>pages_ferradura/</code></label></div>
                 <div class="checklist-item"><input type="checkbox" id="f6-6"><label for="f6-6">Testei o site publicado e todos os links funcionam</label></div>
                 <div class="checklist-item"><input type="checkbox" id="f6-7"><label for="f6-7">Adicionei GIF ou screenshot do console executando o simulador</label></div>
-                <div class="checklist-item"><input type="checkbox" id="f6-8"><label for="f6-8">Registrei o que aprendi e anotei próximos passos de estudo</label></div>
+                <div class="checklist-item"><input type="checkbox" id="f6-8"><label for="f6-8">Compartilhei o link do repositório e do certificado gerado</label></div>
             </div>
 
             <div class="alert-ferradura">
-                <h3>🏆 Você completou o Circuito Ferradura!</h3>
+                <h4>🏆 Você completou o Circuito Ferradura!</h4>
                 <p>
-                    Das variáveis na terra vermelha de Palotina até a organização dos exemplos —
-                    você chegou ao fim desta trilha introdutória.
-                    Agora é hora de registrar sua conclusão localmente.
+                    Das variáveis na terra vermelha de Palotina até um portfólio completo no GitHub —
+                    36 horas de Python aplicadas à cultura de quem cresceu pedalando.
+                    Agora é hora de gerar seu certificado.
                 </p>
-                <a href="conclusao.html" class="btn btn-ferradura">Registrar minha conclusão →</a>
+                <a href="conclusao.html" class="btn btn-ferradura">Gerar meu certificado CF-1993 →</a>
             </div>
 
             <div class="nav-fases">
                 <a href="fase_05.html" class="btn btn-outline-secondary">← Fase 5: A Grande Corrida</a>
-                <a href="conclusao.html" class="btn btn-ferradura">Conclusão →</a>
+                <a href="conclusao.html" class="btn btn-ferradura">Certificado →</a>
             </div>
 
         </div>
@@ -302,11 +328,10 @@ https://circuito.caracore.com.br/curso/conclusao.html</code></pre>
             <div class="col-md-6 text-end"><p><a href="index.html">← Voltar ao início</a></p></div>
         </div>
     </div>
-<p class="mb-0"><a href="privacidade.html">Política de Privacidade</a> · <button type="button" class="btn btn-link p-0 align-baseline" id="lgpd-preferencias">Preferências de privacidade</button></p>
 <div class="container">
-<aside class="cc-anuncio" data-cc-anuncio-pub="" aria-label="Espaço de anúncio">
+<aside class="cc-anuncio" data-cc-anuncio-pub="pub-1497735070111109" aria-label="Espaço de anúncio">
 <p class="cc-anuncio-rotulo">Espaço de anúncio</p>
-<p class="cc-anuncio-corpo">Este cartão é um espaço estático da casa, sem iframe e sem carregamento externo — nada de quadro quebrado no modo avião. O curso e o download continuam na <a href="https://download.caracore.com.br/download.html#circuito">Central de Downloads do Circuito Ferradura</a>.</p>
+<p class="cc-anuncio-corpo">Este cartão é o espaço reservado à monetização do circuito e leva o identificador do editor AdSense como dado (<code>data-cc-anuncio-pub</code>). A página pública só executa script do próprio site, portanto nenhum anúncio de terceiro é carregado aqui: o cartão permanece institucional, online e offline, sem iframe e sem quadro quebrado no modo avião. O caminho institucional continua valendo nos dois estados: <a href="https://download.caracore.com.br/download.html#circuito">Central de Downloads do Circuito Ferradura</a>.</p>
 </aside>
 </div>
 </footer>
@@ -323,16 +348,8 @@ https://circuito.caracore.com.br/curso/conclusao.html</code></pre>
     </div>
 </div>
 
-<script src="assets/js/bootstrap.bundle.min.js"></script>
-<script src="assets/js/scripts.js"></script>
-<div class="cc-i-foot">
-<p class="cc-i-foot-legal">Caracol Lab Escola e Aprendizado · marca educacional de Cara Core Informática · CNPJ 23.969.028/0001-37 · Campo Largo/PR</p>
-<p class="cc-i-foot-links"><a class="cc-i-backlink" href="../licenca-uso.html">Licença e uso</a><span class="cc-i-topbar-sep" aria-hidden="true">·</span><a class="cc-i-backlink" href="mailto:suporte@caracore.com.br">suporte@caracore.com.br</a></p>
-<p class="cc-i-foot-note">Circuito Ferradura: produto educacional em evolução. Uso pessoal gratuito; uso institucional mediante conversa e licença.</p>
-</div>
-    <script src="assets/js/pwa.js"></script>
+<script src="../assets/js/bootstrap.bundle.min.js"></script>
+<script src="../assets/js/scripts.js"></script>
+<script src="../assets/js/pwa.js"></script>
 </body>
 </html>
-
-
-

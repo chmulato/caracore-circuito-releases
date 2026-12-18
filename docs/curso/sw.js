@@ -4,16 +4,20 @@
  * Instala a casca completa do curso (paginas, CSS, JS, imagens, icones e
  * manifesto) no primeiro carregamento e serve tudo a partir do cache depois
  * disso, inclusive em modo aviao. Nada de CDN: a lista abaixo so contem
- * arquivos que existem nesta pasta do curso, com caminho relativo. Requisicoes de
+ * arquivos que existem nesta oficina, com caminho relativo. Requisicoes de
  * outra origem passam direto pela rede e nunca entram no cache.
  *
  * Registro feito por assets/js/pwa.js, só em origem segura (https ou localhost).
  * Quando REVISAO_CASCA sobe, a casca troca de nome e o activate apaga as
  * revisoes anteriores sem tocar em caches de outras aplicacoes da mesma origem.
+ * O espelho publico sobe a propria casca por fora desta oficina, entao a
+ * revisao daqui precisa ficar sempre acima da que o ar serve: como a busca e
+ * cache-first pelo nome, repetir um numero ja publicado entrega o conteudo
+ * velho para quem ja instalou.
  */
 
 var VERSAO = "2.0.24";
-var REVISAO_CASCA = 15;
+var REVISAO_CASCA = 16;
 var PREFIXO = "circuito-ferradura-";
 var CASCA = PREFIXO + "casca-" + VERSAO + "-r" + REVISAO_CASCA;
 var RECURSOS = PREFIXO + "recursos-" + VERSAO + "-r" + REVISAO_CASCA;
@@ -32,15 +36,15 @@ var ARQUIVOS_CASCA = [
   "./apresentacao_circuito_ferradura.html",
   "./privacidade.html",
   "./manifest.webmanifest",
-  "./assets/css/style.css",
-  "./assets/css/bootstrap.min.css",
-  "./assets/js/scripts.js",
-  "./assets/js/bootstrap.bundle.min.js",
-  "./assets/js/pwa.js",
-  "./assets/icons/icon-192.png",
-  "./assets/icons/icon-512.png",
-  "./assets/icons/icon-maskable-512.png",
-  "./assets/icons/apple-touch-icon.png",
+  "../assets/css/style.css",
+  "../assets/css/bootstrap.min.css",
+  "../assets/js/scripts.js",
+  "../assets/js/bootstrap.bundle.min.js",
+  "../assets/js/pwa.js",
+  "../assets/icons/icon-192.png",
+  "../assets/icons/icon-512.png",
+  "../assets/icons/icon-maskable-512.png",
+  "../assets/icons/apple-touch-icon.png",
   "./assets/img/imagem_inicial.webp",
   "./assets/img/imagem_circuito.webp",
   "./assets/img/imagem_modulo_01.webp",
@@ -49,18 +53,19 @@ var ARQUIVOS_CASCA = [
   "./assets/img/imagem_modulo_04.webp",
   "./assets/img/imagem_modulo_05.webp",
   "./assets/img/imagem_modulo_06.webp",
-  "./assets/img/logo.png",
-  "./assets/img/caracol.svg"
+  "../assets/img/logo.png",
+  "../assets/img/logo_p.png",
+  "../assets/img/caracol.svg"
 ];
 
 var ESSENCIAIS = [
   "./index.html",
   "./manifest.webmanifest",
-  "./assets/css/bootstrap.min.css",
-  "./assets/css/style.css",
-  "./assets/js/scripts.js",
-  "./assets/js/bootstrap.bundle.min.js",
-  "./assets/js/pwa.js"
+  "../assets/css/bootstrap.min.css",
+  "../assets/css/style.css",
+  "../assets/js/scripts.js",
+  "../assets/js/bootstrap.bundle.min.js",
+  "../assets/js/pwa.js"
 ];
 
 function cascar(cache, urls) {

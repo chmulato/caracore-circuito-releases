@@ -8,83 +8,109 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <link rel="icon" href="../assets/images/favicon.ico" type="image/x-icon">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#1a7a3c">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Ferradura">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" type="image/png" sizes="192x192" href="../assets/icons/icon-192.png">
+    <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
     <title>Circuito Ferradura — Ábaco Romano, Lógica e Python para Jovens</title>
-    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="../assets/css/caracore-core-typography.css">
-  <link rel="stylesheet" href="../assets/css/caracore-institutional-components.css">
+    <link href="../assets/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="icon" href="../assets/images/favicon.ico" type="image/x-icon">
   <link rel="stylesheet" href="../assets/css/caracore-institutional-theme.css">
   <link rel="stylesheet" href="../assets/css/natal-2026.css">
+  <link rel="stylesheet" href="/assets/css/caracore-core-typography.css">
+  <link rel="stylesheet" href="/assets/css/caracore-institutional-components.css">
+    <link rel="canonical" href="https://circuito.caracore.com.br/curso/index.html">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'">
     <meta name="description" content="Curso Circuito Ferradura: ábaco romano, lógica e Python para jovens, em seis fases inspiradas na pista de Palotina de 1993.">
-    <link rel="canonical" href="https://circuito.caracore.com.br/curso/index.html">
-        <meta property="og:site_name" content="Circuito Ferradura — Caracol Lab Escola e Aprendizado">
+    <meta property="og:site_name" content="Circuito Ferradura — Caracol Lab Escola e Aprendizado">
     <meta property="og:locale" content="pt_BR">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Circuito Ferradura — Ábaco Romano, Lógica e Python para Jovens">
+    <meta property="og:description" content="Curso Circuito Ferradura: ábaco romano, lógica e Python para jovens, em seis fases inspiradas na pista de Palotina de 1993.">
+    <meta property="og:url" content="https://circuito.caracore.com.br/curso/index.html">
+    <meta property="og:image" content="https://circuito.caracore.com.br/curso/assets/img/imagem_inicial.webp">
     <meta property="og:image:alt" content="Caracol Lab Escola e Aprendizado — Circuito Ferradura">
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-    "@context": "https://schema.org",
-    "@graph": [
-    {
-    "@type": "Course",
-    "name": "Circuito Ferradura — Ábaco Romano, Lógica e Python para Jovens",
-    "description": "Curso Circuito Ferradura: ábaco romano, lógica e Python para jovens, em seis fases inspiradas na pista de Palotina de 1993.",
-    "url": "https://circuito.caracore.com.br/curso/index.html",
-    "inLanguage": "pt-BR",
-    "isAccessibleForFree": true,
-    "teaches": [
-    "Ábaco romano",
-    "Lógica",
-    "Python"
-    ],
-    "provider": {
-    "@id": "https://caracore.com.br/#organizacao"
-    }
+      "@type": "Course",
+      "name": "Circuito Ferradura — Ábaco Romano, Lógica e Python para Jovens",
+      "description": "Curso Circuito Ferradura: ábaco romano, lógica e Python para jovens, em seis fases inspiradas na pista de Palotina de 1993.",
+      "url": "https://circuito.caracore.com.br/curso/index.html",
+      "inLanguage": "pt-BR",
+      "isAccessibleForFree": true,
+      "teaches": [
+        "Ábaco romano",
+        "Lógica",
+        "Python"
+      ],
+      "provider": {
+        "@id": "https://caracol.caracore.com.br/#organizacao"
+      }
     },
     {
-    "@type": "Organization",
-    "@id": "https://caracore.com.br/#organizacao",
-    "name": "Cara Core Informática",
-    "alternateName": "Caracol Lab Escola e Aprendizado",
-    "url": "https://caracore.com.br/",
-    "logo": "https://circuito.caracore.com.br/assets/img/caracol.svg",
-    "email": "suporte@caracore.com.br",
-    "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Campo Largo",
-    "addressRegion": "PR",
-    "addressCountry": "BR"
+      "@type": "Organization",
+      "@id": "https://caracol.caracore.com.br/#organizacao",
+      "name": "Caracol Lab Escola e Aprendizado",
+      "url": "https://caracol.caracore.com.br/",
+      "logo": "https://circuito.caracore.com.br/assets/img/caracol.svg",
+      "parentOrganization": {
+        "@id": "https://caracore.com.br/#organizacao"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://caracore.com.br/#organizacao",
+      "name": "Cara Core Informática",
+      "url": "https://caracore.com.br/",
+      "logo": "https://circuito.caracore.com.br/assets/img/caracol.svg",
+      "description": "Empresa de suporte do produto: canal por WhatsApp, Telegram e e-mail. O produto pertence ao Caracol Lab Escola e Aprendizado.",
+      "email": "suporte@caracore.com.br",
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "telephone": "+5541999097797",
+          "availableLanguage": [
+            "pt-BR"
+          ]
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "suporte@caracore.com.br",
+          "availableLanguage": [
+            "pt-BR"
+          ]
+        }
+      ],
+      "sameAs": [
+        "https://t.me/chmulato"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Campo Largo",
+        "addressRegion": "PR",
+        "addressCountry": "BR"
+      }
     }
-    }
-    ]
-    }
-    </script>
-        <meta property="og:title" content="Circuito Ferradura — Ábaco Romano, Lógica e Python para Jovens">
-    <meta property="og:description" content="Curso Circuito Ferradura: ábaco romano, lógica e Python para jovens, em seis fases inspiradas na pista de Palotina de 1993.">
-    <meta property="og:image" content="https://circuito.caracore.com.br/curso/assets/img/imagem_inicial.webp">
-    <meta property="og:url" content="https://circuito.caracore.com.br/curso/index.html">
-    <meta property="og:type" content="website">
-    <link rel="manifest" href="manifest.webmanifest">
-    <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"Organization","name":"Caracol Lab Escola e Aprendizado","alternateName":"Caracol Lab","url":"https://circuito.caracore.com.br/","logo":"https://circuito.caracore.com.br/assets/img/caracol.svg","brand":{"@type":"Brand","name":"Caracol Lab Escola e Aprendizado"},"parentOrganization":{"@type":"Organization","name":"Cara Core Informática","identifier":"CNPJ 23.969.028/0001-37","address":{"@type":"PostalAddress","addressLocality":"Campo Largo","addressRegion":"PR","addressCountry":"BR"}},"publisher":{"@type":"Organization","name":"Cara Core Informática"}}
+  ]
+}
     </script>
 </head>
 <body>
-<nav class="cc-i-topbar" aria-label="Navegação institucional">
-<a class="cc-i-backlink cc-i-brand" href="https://caracol.caracore.com.br/"><img class="cc-i-brand-logo" src="../assets/img/caracol.svg" alt="" aria-hidden="true" width="28" height="19">Caracol Lab Escola e Aprendizado</a>
-<span class="cc-i-topbar-sep" aria-hidden="true">·</span>
-<a class="cc-i-backlink" href="https://caracore.com.br/">Cara Core Informática</a>
-<span class="cc-i-topbar-sep" aria-hidden="true">·</span>
-<a class="cc-i-backlink" href="https://caracore.com.br/portfolio.html" rel="noopener">Portfólio</a>
-<span class="cc-i-topbar-sep" aria-hidden="true">·</span>
-<a class="cc-i-backlink" href="https://download.caracore.com.br/download.html#circuito" rel="noopener">Central de Downloads</a>
-</nav>
 
 <nav class="navbar navbar-expand-lg navbar-dark">
     <div class="container">
-        <a class="navbar-brand" href="index.html"><img class="cc-caracol-logo" src="assets/img/caracol.svg" alt="" width="26" height="26" aria-hidden="true">🏁 Circuito Ferradura<span class="tag-versao">v2.0.24</span></a>
+        <a class="navbar-brand" href="index.html"><img class="cc-caracol-logo" src="../assets/img/caracol.svg" alt="" width="26" height="26" aria-hidden="true">🏁 Circuito Ferradura<span class="tag-versao">v2.0.24</span></a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -92,7 +118,7 @@
             <ul class="navbar-nav ms-auto">
                 <li class="nav-item"><a class="nav-link active" href="index.html">Início</a></li>
                 <li class="nav-item dropdown">
-                    <button type="button" class="nav-link dropdown-toggle" id="navFases" data-bs-toggle="dropdown">Fases</button>
+                    <a class="nav-link dropdown-toggle" href="#" id="navFases" role="button" data-bs-toggle="dropdown">Fases</a>
                     <ul class="dropdown-menu" aria-labelledby="navFases">
                         <li><a class="dropdown-item" href="fase_01.html">Fase 1 — O Terreno Vazio</a></li>
                         <li><a class="dropdown-item" href="fase_02.html">Fase 2 — A Curva da Paineira</a></li>
@@ -103,7 +129,7 @@
                     </ul>
                 </li>
                 <li class="nav-item"><a class="nav-link" href="mundo_do_conhecimento.html">Pista</a></li>
-                <li class="nav-item"><a class="nav-link" href="conclusao.html">Registro de conclusão</a></li>
+                <li class="nav-item"><a class="nav-link" href="conclusao.html">Certificado</a></li>
             </ul>
         </div>
     </div>
@@ -116,7 +142,7 @@
         <div class="hero-image-container">
             <img src="assets/img/imagem_inicial.webp"
                  alt="Circuito Ferradura — Ábaco Romano, Lógica e Python para Jovens"
-                 class="hero-image" width="1536" height="1024">
+                 class="hero-image">
             <div class="hero-overlay">
                 <div class="container">
                     <div class="row justify-content-center">
@@ -125,7 +151,7 @@
                             <span class="cc-natal-selo">Natal 2026</span>
                             <p class="hero-subtitle lead text-white mb-4">Ábaco Romano, Lógica e Programação Python<br>Inspirado na pista de terra vermelha de Palotina — 1993</p>
                             <a href="#conteudo-principal" class="btn btn-palotina btn-lg me-2">Começar Agora</a>
-                            <a href="https://circuito.caracore.com.br/download.html" class="btn btn-outline-light btn-lg">Instalar como aplicativo</a>
+                            <a href="apresentacao_circuito_ferradura.html" class="btn btn-outline-light btn-lg">Instalar como aplicativo</a>
                         </div>
                     </div>
                 </div>
@@ -149,8 +175,11 @@
             <div class="content-section text-center mb-5">
                 <h2>Sobre o Curso</h2>
                 <p>
-                    O <strong>Circuito Ferradura</strong> foi desenvolvido pela <strong>Cara Core Informática</strong>
-                    para ensinar lógica e programação de forma lúdica e histórica. Em 6 fases progressivas, o aluno
+                    O <strong>Circuito Ferradura</strong> é um produto do <strong>Caracol Lab Escola e
+                    Aprendizado</strong>, a frente educacional da <strong>Cara Core Informática</strong>.
+                    O suporte do curso é da <strong>Cara Core Informática</strong>, pelo WhatsApp e pelo
+                    Telegram da empresa.
+                    O curso ensina lógica e programação de forma lúdica e histórica. Em 6 fases progressivas, o aluno
                     percorre o mesmo circuito de bicicleta que inspira o nome: uma pista em forma de ferradura,
                     com largada, curvas, rampa, subida, reta final e chegada.
                 </p>
@@ -175,7 +204,7 @@
                         <div class="card h-100">
                             <div class="card-body">
                                 <h3>🏎 Completar o Circuito</h3>
-                                <p>Resumo do aprendizado, registro local de conclusão e próximos passos para continuar estudando.</p>
+                                <p>Portfólio documentado, certificado oficial e roadmap de carreira ao cruzar a linha de chegada.</p>
                             </div>
                         </div>
                     </div>
@@ -183,12 +212,12 @@
             </div>
 
             <div class="alert-palotina mb-5">
-                <h3>🎯 Pré-requisitos</h3>
+                <h4>🎯 Pré-requisitos</h4>
                 <ul>
                     <li>Conhecimentos básicos de informática</li>
                     <li>Interesse em lógica, matemática e programação</li>
                     <li>Celular ou computador (Windows, Linux ou macOS) com navegador moderno</li>
-                    <li>Python 3.10 ou superior apenas para rodar os exercícios no computador</li>
+                    <li>Python 3.9 ou superior apenas para rodar os exercícios no computador</li>
                 </ul>
             </div>
 
@@ -200,7 +229,7 @@
                 <div class="circuit-container mb-4">
                     <img src="assets/img/imagem_circuito.webp"
                          alt="Circuito Ferradura — Mapa das 6 Fases"
-                         class="circuit-background-image" width="1536" height="1024" loading="lazy">
+                         class="circuit-background-image">
                     <svg class="circuit-svg" viewBox="0 0 800 750" xmlns="http://www.w3.org/2000/svg">
                         <path d="M 150 80 Q 50 80 50 375 Q 50 620 150 620 L 650 620 Q 750 620 750 375 Q 750 80 650 80"
                               class="circuit-path" fill="none" stroke-dasharray="8,4">
@@ -217,7 +246,7 @@
                     <a href="fase_01.html" class="circuit-node" data-fase="1">
                         <div class="node-circle"><span class="node-number">01</span></div>
                         <div class="node-content">
-                            <h3>O Terreno Vazio</h3>
+                            <h5>O Terreno Vazio</h5>
                             <span class="badge-duracao">8h</span>
                             <p class="node-description">Variáveis, condicionais, loops e o Ábaco Romano em Python.</p>
                         </div>
@@ -226,7 +255,7 @@
                     <a href="fase_02.html" class="circuit-node" data-fase="2">
                         <div class="node-circle"><span class="node-number">02</span></div>
                         <div class="node-content">
-                            <h3>A Curva da Paineira</h3>
+                            <h5>A Curva da Paineira</h5>
                             <span class="badge-duracao">8h</span>
                             <p class="node-description">Pygame, coordenadas, eventos e o Pong da pista.</p>
                         </div>
@@ -235,7 +264,7 @@
                     <a href="fase_03.html" class="circuit-node" data-fase="3">
                         <div class="node-circle"><span class="node-number">03</span></div>
                         <div class="node-content">
-                            <h3>O Salto da Rampa</h3>
+                            <h5>O Salto da Rampa</h5>
                             <span class="badge-duracao">8h</span>
                             <p class="node-description">Minecraft Education, Pillow e animações GIF automáticas.</p>
                         </div>
@@ -244,7 +273,7 @@
                     <a href="fase_04.html" class="circuit-node" data-fase="4">
                         <div class="node-circle"><span class="node-number">04</span></div>
                         <div class="node-content">
-                            <h3>A Subida de Recuperação</h3>
+                            <h5>A Subida de Recuperação</h5>
                             <span class="badge-duracao">6h</span>
                             <p class="node-description">IA, Machine Learning e bots inteligentes na subida.</p>
                         </div>
@@ -253,7 +282,7 @@
                     <a href="fase_05.html" class="circuit-node" data-fase="5">
                         <div class="node-circle"><span class="node-number">05</span></div>
                         <div class="node-content">
-                            <h3>A Grande Corrida</h3>
+                            <h5>A Grande Corrida</h5>
                             <span class="badge-duracao">6h</span>
                             <p class="node-description">OAuth 2.0, OIDC, JWT e segurança digital aplicada.</p>
                         </div>
@@ -262,9 +291,9 @@
                     <a href="fase_06.html" class="circuit-node" data-fase="6">
                         <div class="node-circle"><span class="node-number">06</span></div>
                         <div class="node-content">
-                            <h3>O Lucro na Calçada</h3>
+                            <h5>O Lucro na Calçada</h5>
                             <span class="badge-duracao">registro final</span>
-                            <p class="node-description">Organização do aprendizado, GitHub e registro local de conclusão.</p>
+                            <p class="node-description">Portfólio, GitHub, code review e certificação oficial.</p>
                         </div>
                     </a>
                 </div>
@@ -286,20 +315,20 @@
             </div>
 
             <div class="alert-ferradura mb-5">
-                <h3>O que você vai praticar</h3>
+                <h4>🏆 O que você vai conquistar</h4>
                 <ul class="mb-0">
                     <li><strong>Ábaco Romano funcional em Python</strong> — escrito por você, do zero</li>
-                    <li><strong>Jogo Pong simples</strong> — tela, controles e placar</li>
+                    <li><strong>Jogo Pong completo</strong> — física real, tela, controles e placar</li>
                     <li><strong>Construção automatizada no Minecraft</strong> — algoritmos visuais</li>
-                    <li><strong>Bot com lógica de decisão</strong> — primeiros passos em automação</li>
-                    <li><strong>Login com OIDC</strong> — introdução a autenticação</li>
-                    <li><strong>Registro local de conclusão</strong> — marca pessoal do fim da trilha</li>
+                    <li><strong>Bot com Inteligência Artificial</strong> — tomada de decisão real</li>
+                    <li><strong>Login seguro com OIDC</strong> — autenticação de nível profissional</li>
+                    <li><strong>Certificado CF-1993-XXXXXXXX</strong> — reconhecimento oficial Cara Core</li>
                 </ul>
             </div>
 
             <div class="text-center mt-5 mb-5">
-                <h2>Quer começar pela primeira fase?</h2>
-                <p class="lead">Teste a proposta no seu ritmo e envie feedback se algo puder melhorar.</p>
+                <h2>Pronto para entrar na pista?</h2>
+                <p class="lead">A terra vermelha de Palotina espera. Seu ábaco está pronto. Pedale!</p>
                 <a href="fase_01.html" class="btn btn-ferradura btn-lg me-3">Iniciar Fase 1</a>
                 <a href="mundo_do_conhecimento.html" class="btn btn-palotina btn-lg">Testar Conhecimentos</a>
             </div>
@@ -320,11 +349,10 @@
             </div>
         </div>
     </div>
-<p class="mb-0"><a href="privacidade.html">Política de Privacidade</a> · <button type="button" class="btn btn-link p-0 align-baseline" id="lgpd-preferencias">Preferências de privacidade</button></p>
 <div class="container">
-<aside class="cc-anuncio" data-cc-anuncio-pub="" aria-label="Espaço de anúncio">
+<aside class="cc-anuncio" data-cc-anuncio-pub="pub-1497735070111109" aria-label="Espaço de anúncio">
 <p class="cc-anuncio-rotulo">Espaço de anúncio</p>
-<p class="cc-anuncio-corpo">Este cartão é um espaço estático da casa, sem iframe e sem carregamento externo — nada de quadro quebrado no modo avião. O curso e o download continuam na <a href="https://download.caracore.com.br/download.html#circuito">Central de Downloads do Circuito Ferradura</a>.</p>
+<p class="cc-anuncio-corpo">Este cartão é o espaço reservado à monetização do circuito e leva o identificador do editor AdSense como dado (<code>data-cc-anuncio-pub</code>). A página pública só executa script do próprio site, portanto nenhum anúncio de terceiro é carregado aqui: o cartão permanece institucional, online e offline, sem iframe e sem quadro quebrado no modo avião. O caminho institucional continua valendo nos dois estados: <a href="https://download.caracore.com.br/download.html#circuito">Central de Downloads do Circuito Ferradura</a>.</p>
 </aside>
 </div>
 </footer>
@@ -337,7 +365,7 @@
                     <strong>🔒 Proteção de Dados (LGPD)</strong><br>
                     Este site usa <strong>localStorage</strong> para salvar seu progresso no curso.
                     Ao continuar, você concorda com nossa
-                    <a href="privacidade.html" class="text-white text-decoration-underline">Política de Privacidade</a> (LGPD).
+                    <a href="#" class="text-white text-decoration-underline">Política de Privacidade</a> (LGPD).
                 </p>
             </div>
             <div class="col-md-4 text-end">
@@ -348,16 +376,8 @@
     </div>
 </div>
 
-<script src="assets/js/bootstrap.bundle.min.js"></script>
-<script src="assets/js/scripts.js"></script>
-<div class="cc-i-foot">
-<p class="cc-i-foot-legal">Caracol Lab Escola e Aprendizado · marca educacional de Cara Core Informática · CNPJ 23.969.028/0001-37 · Campo Largo/PR</p>
-<p class="cc-i-foot-links"><a class="cc-i-backlink" href="../licenca-uso.html">Licença e uso</a><span class="cc-i-topbar-sep" aria-hidden="true">·</span><a class="cc-i-backlink" href="mailto:suporte@caracore.com.br">suporte@caracore.com.br</a></p>
-<p class="cc-i-foot-note">Circuito Ferradura: produto educacional em evolução. Uso pessoal gratuito; uso institucional mediante conversa e licença.</p>
-</div>
-    <script src="assets/js/pwa.js"></script>
+<script src="../assets/js/bootstrap.bundle.min.js"></script>
+<script src="../assets/js/scripts.js"></script>
+<script src="../assets/js/pwa.js"></script>
 </body>
 </html>
-
-
-
