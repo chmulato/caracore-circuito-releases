@@ -13,7 +13,7 @@
  */
 
 var VERSAO = "2.0.24";
-var REVISAO_CASCA = 14;
+var REVISAO_CASCA = 15;
 var PREFIXO = "circuito-ferradura-";
 var CASCA = PREFIXO + "casca-" + VERSAO + "-r" + REVISAO_CASCA;
 var RECURSOS = PREFIXO + "recursos-" + VERSAO + "-r" + REVISAO_CASCA;
