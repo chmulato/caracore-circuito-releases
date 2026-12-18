@@ -1137,3 +1137,329 @@ body:has(#lgpd-banner:not(.d-none)) .pwa-aviso {
 .cc-anuncio-corpo {
     margin: 0;
 }
+
+/* ── Sprint 1: mapa em espiral de Fibonacci ─────────── */
+
+.espiral-conteudo {
+    max-width: 34rem;
+    margin: 0 auto 1rem;
+}
+
+.espiral-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.espiral-traco {
+    fill: none;
+    stroke: rgba(45, 168, 88, .45);
+    stroke-width: 2;
+    stroke-dasharray: 6 5;
+}
+
+.espiral-no {
+    cursor: pointer;
+}
+
+.espiral-no circle {
+    stroke-width: 2;
+}
+
+.espiral-no:hover circle,
+.espiral-no:focus-visible circle {
+    stroke-width: 3.5;
+}
+
+.espiral-no--feito circle {
+    fill: var(--verde-claro);
+    stroke: var(--verde-pista);
+}
+
+.espiral-no--pendente circle {
+    fill: rgba(30, 30, 30, .07);
+    stroke: #9ca3af;
+}
+
+.espiral-no--sem-registro circle {
+    fill: transparent;
+    stroke: #cbd5e1;
+    stroke-dasharray: 3 3;
+}
+
+.espiral-resumo {
+    font-weight: 600;
+    margin: 0 0 .75rem;
+}
+
+.espiral-resumo--ok {
+    color: var(--verde-pista);
+}
+
+.espiral-resumo--fechado {
+    color: #6b7280;
+}
+
+.espiral-legenda-titulo {
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    font-size: .75rem;
+    color: #6b7280;
+    margin: 1rem 0 .4rem;
+}
+
+.espiral-niveis,
+.espiral-fases {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem;
+    padding: 0;
+    margin: 0;
+}
+
+.espiral-niveis li,
+.espiral-fases li {
+    border: 1px solid rgba(45, 168, 88, .35);
+    border-radius: 999px;
+    background: rgba(45, 168, 88, .06);
+    font-size: .82rem;
+    line-height: 1.3;
+    padding: .3rem .75rem;
+}
+
+.espiral-niveis li span,
+.espiral-fases li span {
+    color: #6b7280;
+}
+
+.espiral-fases a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.espiral-fases a:hover,
+.espiral-fases a:focus-visible {
+    text-decoration: underline;
+}
+
+/* ── Sprint 1: editor das provas do ábaco ───────────── */
+
+/* Os blocos do material continuam com white-space: pre !important (regras de
+   .console-block e .console-block code). Editor e painel de saída são outras
+   coisas: o editor quebra linha e a saída usa pre-wrap, porque os dois não
+   podem estourar a página na horizontal a 360 px. */
+
+.prova-editor {
+    margin: -.5rem 0 2rem;
+    padding: 1rem;
+    background: #f7fdf9;
+    border: 1px solid rgba(45, 168, 88, .35);
+    border-top: 0;
+    border-radius: 0 0 .9rem .9rem;
+}
+
+.prova-editor-cabecalho {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: .5rem;
+    margin-bottom: .6rem;
+}
+
+.prova-editor-legenda {
+    font-size: .82rem;
+    color: #6b7280;
+}
+
+.prova-textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 9rem;
+    padding: .75rem;
+    font-family: var(--font-mono);
+    font-size: .9rem;
+    line-height: 1.6;
+    tab-size: 4;
+    color: #111827;
+    background: #ffffff;
+    border: 1px solid rgba(45, 168, 88, .45);
+    border-radius: .6rem;
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+    resize: vertical;
+}
+
+.prova-textarea:focus {
+    outline: 2px solid var(--verde-claro);
+    outline-offset: 1px;
+}
+
+.prova-simbolos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .35rem;
+    margin: .6rem 0;
+}
+
+.prova-simbolo {
+    min-width: 2.4rem;
+    min-height: 2.4rem;
+    padding: .25rem .5rem;
+    font-family: var(--font-mono);
+    font-size: 1rem;
+    line-height: 1;
+    color: #111827;
+    background: #ffffff;
+    border: 1px solid rgba(45, 168, 88, .45);
+    border-radius: .5rem;
+    touch-action: manipulation;
+    -webkit-text-size-adjust: 100%;
+}
+
+.prova-simbolo:active {
+    background: rgba(45, 168, 88, .18);
+}
+
+.prova-acoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin-top: .6rem;
+}
+
+.prova-botao {
+    padding: .5rem .9rem;
+    font-size: .9rem;
+    border: 1px solid transparent;
+    border-radius: .5rem;
+    touch-action: manipulation;
+}
+
+.prova-botao--executar {
+    color: #ffffff;
+    background: var(--verde-pista);
+}
+
+.prova-botao--executar:hover {
+    color: #ffffff;
+    background: var(--verde-claro);
+}
+
+.prova-botao--secundario {
+    color: #111827;
+    background: #ffffff;
+    border-color: rgba(0, 0, 0, .15);
+}
+
+.prova-saida {
+    margin-top: .9rem;
+    padding-top: .75rem;
+    border-top: 1px dashed rgba(45, 168, 88, .4);
+}
+
+.prova-saida-titulo {
+    margin: 0 0 .35rem;
+    font-size: .8rem;
+    color: #6b7280;
+}
+
+.prova-saida-veredito {
+    margin: 0 0 .5rem;
+    font-weight: 700;
+}
+
+.prova-saida--ok {
+    color: var(--verde-pista);
+}
+
+.prova-saida--erro {
+    color: #b42318;
+}
+
+.prova-saida-checagens {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 .5rem;
+    font-size: .88rem;
+}
+
+.prova-saida-checagens li {
+    margin-bottom: .2rem;
+}
+
+.prova-checagem--ok {
+    color: #1f7a3d;
+}
+
+.prova-checagem--erro {
+    color: #b42318;
+}
+
+.prova-saida-conformidade {
+    margin: 0 0 .6rem;
+    font-size: .85rem;
+    color: #374151;
+}
+
+.prova-saida-rotulo {
+    margin: 0 0 .3rem;
+    font-size: .8rem;
+    color: #6b7280;
+}
+
+.prova-saida-esperada {
+    margin: 0;
+    padding: .75rem;
+    font-family: var(--font-mono);
+    font-size: .85rem;
+    line-height: 1.6;
+    color: #fdba74;
+    background: var(--cinza-console);
+    border-radius: .6rem;
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+    overflow-x: auto;
+}
+
+@media (max-width: 575.98px) {
+    .espiral-conteudo {
+        max-width: 100%;
+    }
+
+    .prova-editor {
+        padding: .75rem;
+    }
+
+    .prova-acoes .prova-botao {
+        flex: 1 1 100%;
+    }
+}
+
+@media (pointer: coarse) {
+    /* Mesma régua de 44 px do cartão de instalação: os símbolos da barra
+       rápida precisam de alvo tocável no celular */
+    .prova-simbolo {
+        min-width: 44px;
+        min-height: 44px;
+    }
+
+    .prova-botao {
+        min-height: 44px;
+    }
+
+    .espiral-fases li {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+    }
+}
+
+@media print {
+    .espiral-conteudo,
+    .espiral-legenda,
+    .prova-editor {
+        display: none;
+    }
+}

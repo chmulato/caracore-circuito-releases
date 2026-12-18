@@ -135,11 +135,6 @@
                         <div class="invalid-feedback">Informe seu nome completo.</div>
                     </div>
                     <div class="mb-3">
-                        <label for="cert-email-input" class="form-label fw-bold">E-mail (opcional)</label>
-                        <input type="email" class="form-control" id="cert-email-input"
-                               placeholder="Ex.: joao@ferradura.dev" autocomplete="off">
-                    </div>
-                    <div class="mb-3">
                         <label for="cert-data-input" class="form-label fw-bold">Data de conclusão <span class="text-danger">*</span></label>
                         <input type="date" class="form-control" id="cert-data-input" required>
                     </div>
@@ -147,6 +142,7 @@
                         Gerar Registro CF-1993
                     </button>
                 </form>
+                <div id="cert-aviso" class="alert alert-warning mt-3 d-none" role="alert"></div>
             </div>
 
             <!-- Registro gerado -->
@@ -195,8 +191,11 @@
                 <div class="alert-palotina mt-4">
                     <h3>Sobre este registro</h3>
                     <p class="mb-0">
-                        O código <strong id="cert-codigo-info">CF-1993-XXXXXXXX</strong> é gerado localmente
-                        a partir do nome informado. Ele não representa certificação oficial externa nem reconhecimento
+                        O código <strong id="cert-codigo-info">CF-1993-XXXXXXXX</strong> é gerado aqui
+                        no seu navegador a partir do seu nome com FNV-1a de 32 bits. É uma referência
+                        para o seu registro, não uma assinatura criptográfica: não existe validador
+                        online do certificado, e o código não prova nada a terceiros.
+                        Ele não representa certificação oficial externa nem reconhecimento
                         profissional; serve como registro pessoal de conclusão da trilha.
                     </p>
                 </div>
