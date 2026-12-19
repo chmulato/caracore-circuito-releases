@@ -165,7 +165,7 @@ self.addEventListener("fetch", function (evento) {
 
   if (pedido.mode === "navigate") {
     evento.respondWith(
-      caches.match(pedido, { ignoreSearch: true }).then(function (resposta) {
+      caches.match(pedido, { cacheName: CASCA, ignoreSearch: true }).then(function (resposta) {
         if (resposta) {
           return resposta;
         }
@@ -176,7 +176,7 @@ self.addEventListener("fetch", function (evento) {
           })
           .catch(function () {
             return caches
-              .match("./index.html", { ignoreSearch: true })
+              .match("./index.html", { cacheName: CASCA, ignoreSearch: true })
               .then(function (chao) {
                 return chao || fora_da_casca();
               });
