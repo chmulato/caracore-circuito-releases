@@ -196,16 +196,32 @@ document.addEventListener('DOMContentLoaded', function () {
     const certForm = document.getElementById('certificate-form');
     if (certForm) certForm.addEventListener('submit', gerarCertificado);
 
+    // A faixa e `position: fixed`, entao nao empurra nada: sem folga no corpo, o
+    // pe da pagina fica sob ela na rolagem maxima e nenhum dedo alcanca. Aqui a
+    // faixa e da pagina (nao injetada pelo analytics.js), entao a folga mora no
+    // controle dela: mede a altura real, soma 12 px e devolve o corpo ao normal.
+    function syncLgpdClearance() {
+        const faixa = document.getElementById('lgpd-banner');
+        const visivel = faixa && !faixa.classList.contains('d-none') &&
+            getComputedStyle(faixa).display !== 'none';
+        document.body.style.paddingBottom = visivel
+            ? (Math.ceil(faixa.getBoundingClientRect().height) + 12) + 'px'
+            : '';
+    }
+    window.addEventListener('resize', syncLgpdClearance);
+
     // LGPD banner
     if (!localStorage.getItem('lgpd_consent_ferradura')) {
         const banner = document.getElementById('lgpd-banner');
         if (banner) banner.classList.remove('d-none');
+        syncLgpdClearance();
     }
 
     document.getElementById('lgpd-accept')?.addEventListener('click', () => {
         localStorage.setItem('lgpd_consent_ferradura', 'accepted');
         localStorage.setItem('lgpd_consent_ferradura_date', new Date().toISOString());
         document.getElementById('lgpd-banner')?.classList.add('d-none');
+        syncLgpdClearance();
         initChecklist();
     });
 
@@ -213,11 +229,13 @@ document.addEventListener('DOMContentLoaded', function () {
         localStorage.setItem('lgpd_consent_ferradura', 'denied');
         localStorage.removeItem('circuito_ferradura_progress');
         document.getElementById('lgpd-banner')?.classList.add('d-none');
+        syncLgpdClearance();
         alert('Você optou por não salvar dados. O progresso não será registrado.');
     });
 
     document.getElementById('lgpd-preferencias')?.addEventListener('click', () => {
         document.getElementById('lgpd-banner')?.classList.remove('d-none');
+        syncLgpdClearance();
     });
 
     document.getElementById('btn-imprimir-registro')?.addEventListener('click', () => {
