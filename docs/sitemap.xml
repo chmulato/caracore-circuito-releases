@@ -17,4 +17,10 @@
   <url><loc>https://circuito.caracore.com.br/curso/conclusao.html</loc></url>
   <url><loc>https://circuito.caracore.com.br/curso/privacidade.html</loc></url>
   <url><loc>https://circuito.caracore.com.br/curso/apresentacao_circuito_ferradura.html</loc></url>
+  <url>
+    <loc>https://circuito.caracore.com.br/artifacts/apresentacao_circuito_ferradura.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
