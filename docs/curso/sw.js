@@ -17,7 +17,7 @@
  */
 
 var VERSAO = "2.0.24";
-var REVISAO_CASCA = 22;
+var REVISAO_CASCA = 23;
 var PREFIXO = "circuito-ferradura-";
 var CASCA = PREFIXO + "casca-" + VERSAO + "-r" + REVISAO_CASCA;
 var RECURSOS = PREFIXO + "recursos-" + VERSAO + "-r" + REVISAO_CASCA;
@@ -41,6 +41,7 @@ var ARQUIVOS_CASCA = [
   "../assets/js/scripts.js",
   "../assets/js/bootstrap.bundle.min.js",
   "../assets/js/pwa.js",
+  "../assets/js/cc-anuncio.js",
   "../assets/icons/icon-192.png",
   "../assets/icons/icon-512.png",
   "../assets/icons/icon-maskable-512.png",
